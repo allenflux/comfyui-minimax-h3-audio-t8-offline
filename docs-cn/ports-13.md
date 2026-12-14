@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-12.md)　·　[下一页](ports-14.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3LocalMVVocalLockVisualRendererV3T8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Local MV Vocal Lock Visual Renderer V3 / 单人物视觉合同生成 (Advanced EXP/T8)"]
-    A["audio_vae · VAE<br/>base_seed · INT<br/>bit_depth · COMBO<br/>chain_id · STRING<br/>另有 18 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_scenes · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Local MV Vocal Lock Visual Renderer V3 / 单人物视觉合同生成 (Advanced EXP/T8) · 接线图](art/node-121.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +62,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MVRef2VAPromptCompilerT8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 MV Ref2VA Prompt Compiler / 本地口型分镜提示词 (Advanced EXP/T8)"]
-    A["camera_pattern · STRING<br/>exact_lyrics_json · STRING<br/>global_creative_prompt · STRING<br/>non_vocal_action · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["mv_prompt_plan · H3_T8_MV_PROMPT_PLAN<br/>segment_prompts_json · STRING<br/>prompt_relay_events · H3_T8_PROMPT_RELAY_EVENTS<br/>prompt_preview · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 MV Ref2VA Prompt Compiler / 本地口型分镜提示词 (Advanced EXP/T8) · 接线图](art/node-122.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,15 +85,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MVVocalLockPromptCompilerV2T8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 MV Vocal Lock Prompt Compiler V2 / 官方六段式口型提示词 (Advanced EXP/T8)"]
-    A["camera_pattern · STRING<br/>exact_vocal_text_json · STRING<br/>global_creative_prompt · STRING<br/>non_vocal_action · STRING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["mv_vocal_lock_prompt_plan · H3_T8_MV_VOCAL_LOCK_PROMPT_PLAN<br/>segment_prompts_json · STRING<br/>prompt_relay_events · H3_T8_PROMPT_RELAY_EVENTS<br/>prompt_preview · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 MV Vocal Lock Prompt Compiler V2 / 官方六段式口型提示词 (Advanced EXP/T8) · 接线图](art/node-123.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -134,15 +110,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MVVocalLockScenePlannerV2T8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 MV Vocal Lock Scene Planner V2 / 独立人声分镜 (Advanced EXP/T8)"]
-    A["analysis_hop_ms · INT<br/>full_song · AUDIO<br/>manual_boundaries_json · STRING<br/>max_scene_seconds · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["scene_plan · H3_T8_MV_SCENE_PLAN<br/>scene_count · INT<br/>duration_seconds · FLOAT<br/>timeline_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 MV Vocal Lock Scene Planner V2 / 独立人声分镜 (Advanced EXP/T8) · 接线图](art/node-124.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,15 +134,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MVVocalLockVisualDirectorV3T8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 MV Vocal Lock Visual Director V3 / 单人物逐镜头导演 (Advanced EXP/T8)"]
-    A["exact_vocal_text_json · STRING<br/>global_creative_prompt · STRING<br/>non_vocal_action · STRING<br/>performer_description · STRING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["mv_vocal_lock_prompt_plan · H3_T8_MV_VOCAL_LOCK_PROMPT_PLAN<br/>segment_prompts_json · STRING<br/>prompt_relay_events · H3_T8_PROMPT_RELAY_EVENTS<br/>prompt_preview · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 MV Vocal Lock Visual Director V3 / 单人物逐镜头导演 (Advanced EXP/T8) · 接线图](art/node-125.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -199,17 +159,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MVVocalScenePlannerT8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 MV Vocal Scene Planner / 本地歌曲分镜 (Advanced EXP/T8)"]
-    A["analysis_hop_ms · INT<br/>full_song · AUDIO<br/>manual_boundaries_json · STRING<br/>max_scene_seconds · FLOAT<br/>另有 3 项"] -->|必填| N
-    B["vocal_stem · AUDIO"] -->|可选| N
-    N -->|输出| Z["scene_plan · H3_T8_MV_SCENE_PLAN<br/>scene_count · INT<br/>duration_seconds · FLOAT<br/>timeline_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 MV Vocal Scene Planner / 本地歌曲分镜 (Advanced EXP/T8) · 接线图](art/node-126.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -233,17 +183,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MeridianConfigEXPT8`　·　菜单 `T8/MiniMax H3/Meridian (EXP)`
 
-```mermaid
-flowchart LR
-    N["Meridian 1 · 模型与资源 INT8/T8"]
-    A["cache_directory · STRING<br/>cache_gib · FLOAT<br/>model_path · STRING<br/>omega_checkpoint · STRING<br/>另有 3 项"] -->|必填| N
-    B["model · MODEL<br/>video_vae · VAE"] -->|可选| N
-    N -->|输出| Z["runtime · T8_MERIDIAN_RUNTIME<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Meridian 1 · 模型与资源（INT8/T8） · 接线图](art/node-127.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -265,17 +205,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MeridianMaterialEXPT8`　·　菜单 `T8/MiniMax H3/Meridian (EXP)`
 
-```mermaid
-flowchart LR
-    N["Meridian 2 · 素材窗口与几何 T8"]
-    A["runtime · T8_MERIDIAN_RUNTIME<br/>start_frame · INT<br/>window_frames · INT"] -->|必填| N
-    B["image · IMAGE<br/>video · VIDEO"] -->|可选| N
-    N -->|输出| Z["material · T8_MERIDIAN_MATERIAL<br/>source_preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Meridian 2 · 素材窗口与几何（T8） · 接线图](art/node-128.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -294,15 +224,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MeridianCameraEXPT8`　·　菜单 `T8/MiniMax H3/Meridian (EXP)`
 
-```mermaid
-flowchart LR
-    N["Meridian 3 · 运镜 时间编辑器 T8"]
-    A["camera_plan · STRING<br/>frames · INT<br/>material · T8_MERIDIAN_MATERIAL<br/>preset · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["prepared · T8_MERIDIAN_PREPARED<br/>canonical_plan · STRING<br/>warp_preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Meridian 3 · 运镜／时间编辑器（T8） · 接线图](art/node-129.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -322,15 +244,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MeridianGenerateEXPT8`　·　菜单 `T8/MiniMax H3/Meridian (EXP)`
 
-```mermaid
-flowchart LR
-    N["Meridian 4 · 原生3前向生成 T8"]
-    A["audio_mode · COMBO<br/>output_directory · STRING<br/>prepared · T8_MERIDIAN_PREPARED<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Meridian 4 · 原生3前向生成（T8） · 接线图](art/node-130.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

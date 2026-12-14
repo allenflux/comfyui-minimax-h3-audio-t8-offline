@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-25.md)　·　[下一页](ports-27.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3FaceRefineWindowStudioCommitT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Window`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Window Studio Commit / 人工决策提交 (Advanced)"]
-    A["accepted_subranges · STRING<br/>auto_continue · BOOLEAN<br/>base_frames · IMAGE<br/>candidate_window_frames · IMAGE<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["review_frames · IMAGE<br/>current_result_frames · IMAGE<br/>accepted_change_mask · MASK<br/>rejected_change_mask · MASK<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Window Studio Commit / 人工决策提交 (Advanced) · 接线图](art/node-251.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -64,17 +56,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineWindowStudioComposeT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Window`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Window Studio Compose / 已接受窗口合成 (Advanced)"]
-    A["base_frames · IMAGE<br/>studio_id · STRING<br/>window_plan · H3_T8_FACE_REFINE_WINDOW_PLAN"] -->|必填| N
-    B["commit_barrier · STRING"] -->|可选| N
-    N -->|输出| Z["result_frames · IMAGE<br/>combined_accepted_mask · MASK<br/>complete · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Window Studio Compose / 已接受窗口合成 (Advanced) · 接线图](art/node-252.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +75,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineWindowStudioStartT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Window`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Window Studio Start / 多窗口串行启动 (Advanced)"]
-    A["execution_mode · COMBO<br/>max_retries · INT<br/>release_policy · COMBO<br/>retry_delay_seconds · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["window_index · INT<br/>chain_id · STRING<br/>auto_continue · BOOLEAN<br/>job_id · STRING<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Window Studio Start / 多窗口串行启动 (Advanced) · 接线图](art/node-253.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +100,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionAutoGateT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Auto Gate / 动作自动修复旁路 (Advanced)"]
-    A["baseline_audio · AUDIO<br/>baseline_frames · IMAGE<br/>motion_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>repaired_audio · AUDIO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>did_repair · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Auto Gate / 动作自动修复旁路 (Advanced) · 接线图](art/node-254.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +121,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionOverloadAnalyzeT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Overload Analyze / 动作过载分析 (Advanced)"]
-    A["av_latent · LATENT<br/>bridge_tokens · INT<br/>fps · FLOAT<br/>frames · IMAGE<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["motion_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>heat_preview · IMAGE<br/>should_repair · BOOLEAN<br/>expanded_frames · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Overload Analyze / 动作过载分析 (Advanced) · 接线图](art/node-255.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -192,15 +150,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionRecoverAVT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Recover AV / 动作音画回时钟 (Advanced)"]
-    A["audio_mode · COMBO<br/>generated_audio · AUDIO<br/>generated_frames · IMAGE<br/>motion_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Recover AV / 动作音画回时钟 (Advanced) · 接线图](art/node-256.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,15 +170,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionRecoveryComposerT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Recovery Composer / 动作二采编排 (Advanced)"]
-    A["av_latent · LATENT<br/>denoise_fraction · FLOAT<br/>minimum_second_pass_nfe · INT<br/>mode · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>sigmas · SIGMAS<br/>motion_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>actual_second_pass_nfe · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Recovery Composer / 动作二采编排 (Advanced) · 接线图](art/node-257.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,17 +192,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionRetimingPrepareT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Retiming Prepare / 动作扩时二采准备 (Advanced)"]
-    A["audio_seed_mode · COMBO<br/>frames · IMAGE<br/>motion_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>video_vae · VAE"] -->|必填| N
-    B["audio_vae · VAE<br/>source_audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["av_latent · LATENT<br/>smeared_frames · IMAGE<br/>smeared_audio_seed · AUDIO<br/>motion_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Retiming Prepare / 动作扩时二采准备 (Advanced) · 接线图](art/node-258.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -282,15 +214,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionSegmentPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Segment Plan / 动作分段窗口计划 (Advanced)"]
-    A["baseline_audio · AUDIO<br/>coverage · COMBO<br/>frames · IMAGE<br/>handle_frames · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["segment_frames · IMAGE<br/>window_plan · H3_T8_MOTION_RECOVERY_PLAN<br/>first_frame · IMAGE<br/>last_frame · IMAGE<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Segment Plan / 动作分段窗口计划 (Advanced) · 接线图](art/node-259.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -316,15 +240,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionWindowCollectT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Motion Recovery`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Window Collect / 动作窗口断点收集 (Advanced)"]
-    A["baseline_audio · AUDIO<br/>baseline_frames · IMAGE<br/>feather_frames · INT<br/>recovered_audio · AUDIO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>complete · BOOLEAN<br/>windows_on_disk · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Window Collect / 动作窗口断点收集 (Advanced) · 接线图](art/node-260.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

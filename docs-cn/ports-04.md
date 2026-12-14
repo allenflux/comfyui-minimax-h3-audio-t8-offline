@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3AudioRefineAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Audit / 音频精修前置审计 (T8 Advanced EXP)"]
-    A["av_latent · LATENT<br/>conditioned_prompt · STRING<br/>conditioning_report · STRING<br/>hash_chunk_megabytes · INT<br/>另有 5 项"] -->|必填| N
-    B["protected_audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["audit · H3_T8_AUDIO_REFINE_AUDIT<br/>decision · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Audit / 音频精修前置审计 (T8 Advanced EXP) · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,15 +45,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineCompatibilityPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Compatibility Plan / 音频精修兼容计划 (T8 Advanced EXP)"]
-    A["audio_denoise · FLOAT<br/>refine_seed · INT<br/>refine_steps · INT<br/>route · H3_T8_AUDIO_REFINE_COMPAT_ROUTE"] -->|必填| N
-    N -->|输出| Z["plan · H3_T8_AUDIO_REFINE_COMPAT_PLAN<br/>decision · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Compatibility Plan / 音频精修兼容计划 (T8 Advanced EXP) · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -83,15 +65,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineCompatibilitySetupT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Compatibility Setup / 音频精修兼容装配 (T8 Advanced EXP)"]
-    A["av_latent · LATENT<br/>plan · H3_T8_AUDIO_REFINE_COMPAT_PLAN<br/>positive · CONDITIONING<br/>refine_model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>noise · NOISE<br/>guider · GUIDER<br/>sampler · SAMPLER<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Compatibility Setup / 音频精修兼容装配 (T8 Advanced EXP) · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -115,15 +89,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineDualClockSetupT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Dual-Clock Setup / 音频精修双时钟装配 (T8 Advanced EXP)"]
-    A["av_latent · LATENT<br/>model · MODEL<br/>plan · H3_T8_AUDIO_REFINE_PLAN<br/>positive · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>noise · NOISE<br/>guider · GUIDER<br/>sampler · SAMPLER<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Dual-Clock Setup / 音频精修双时钟装配 (T8 Advanced EXP) · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,15 +111,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineDualModelSetupT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Dual-Model Setup / 音频精修双模型装配 (T8 Advanced EXP)"]
-    A["av_latent · LATENT<br/>plan · H3_T8_AUDIO_REFINE_PHASE2_PLAN<br/>positive · CONDITIONING<br/>refine_model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>noise · NOISE<br/>guider · GUIDER<br/>sampler · SAMPLER<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Dual-Model Setup / 音频精修双模型装配 (T8 Advanced EXP) · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +135,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineLongVideoDeliveryT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Long Video Delivery Split / 长视频精修交付分流 (T8 Advanced EXP)"]
-    A["candidate_selected · BOOLEAN<br/>original_continuation_av_latent · LATENT<br/>reviewed_delivery_av_latent · LATENT<br/>segment_index · INT"] -->|必填| N
-    N -->|输出| Z["continuation_av_latent · LATENT<br/>delivery_av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Long Video Delivery Split / 长视频精修交付分流 (T8 Advanced EXP) · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +155,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineModelRouteT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Model Route / 音频精修双模型路由 (T8 Advanced EXP)"]
-    A["audit · H3_T8_AUDIO_REFINE_AUDIT<br/>declared_first_pass_nfe · INT<br/>first_pass_model · MODEL<br/>refine_model · MODEL<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["refine_model · MODEL<br/>route · H3_T8_AUDIO_REFINE_MODEL_ROUTE<br/>decision · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Model Route / 音频精修双模型路由 (T8 Advanced EXP) · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,15 +177,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefinePhase2PlanT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Phase 2 Plan / 音频精修二阶段计划 (T8 Advanced EXP)"]
-    A["audio_denoise · FLOAT<br/>refine_seed · INT<br/>refine_steps · INT<br/>route · H3_T8_AUDIO_REFINE_MODEL_ROUTE"] -->|必填| N
-    N -->|输出| Z["plan · H3_T8_AUDIO_REFINE_PHASE2_PLAN<br/>decision · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Phase 2 Plan / 音频精修二阶段计划 (T8 Advanced EXP) · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -263,15 +197,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefinePlanT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Plan / 音频精修尾段计划 (T8 Advanced EXP)"]
-    A["audio_denoise · FLOAT<br/>audit · H3_T8_AUDIO_REFINE_AUDIT<br/>model_strategy · COMBO<br/>refine_seed · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["plan · H3_T8_AUDIO_REFINE_PLAN<br/>decision · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Plan / 音频精修尾段计划 (T8 Advanced EXP) · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -290,15 +216,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioRefineQualityGateT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Audio Refine Quality Gate / 音频精修人工质量门 (T8 Advanced EXP)"]
-    A["accept_candidate · BOOLEAN<br/>candidate_audio · AUDIO<br/>candidate_av_latent · LATENT<br/>fps · FLOAT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["selected_av_latent · LATENT<br/>selected_audio · AUDIO<br/>candidate_selected · BOOLEAN<br/>decision · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Audio Refine Quality Gate / 音频精修人工质量门 (T8 Advanced EXP) · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

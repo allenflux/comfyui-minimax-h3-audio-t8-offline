@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-28.md)　·　[下一页](ports-30.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3AVLatentSeparateT8`　·　菜单 `T8/MiniMax H3/Source AV/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 AV Latent Separate / 联合潜空间拆分 (EXP/T8)"]
-    A["av_latent · LATENT"] -->|必填| N
-    N -->|输出| Z["video_latent · LATENT<br/>audio_latent · LATENT<br/>report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 AV Latent Separate / 联合潜空间拆分 (EXP/T8) · 接线图](art/node-281.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SourceAVPrepareT8`　·　菜单 `T8/MiniMax H3/Source AV/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Source AV Prepare / 来源音画重绘准备 (EXP/T8)"]
-    A["audio_denoise_strength · FLOAT<br/>audio_fit_policy · COMBO<br/>audio_latent · LATENT<br/>audio_mode · COMBO<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>video_latent · LATENT<br/>audio_latent · LATENT<br/>report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Source AV Prepare / 来源音画重绘准备 (EXP/T8) · 接线图](art/node-282.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +59,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SourceMediaWindowT8`　·　菜单 `T8/MiniMax H3/Source AV/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Source Media Window / 来源视频窗口 (EXP/T8)"]
-    A["frames · IMAGE<br/>height · INT<br/>length · INT<br/>short_audio_policy · COMBO<br/>另有 4 项"] -->|必填| N
-    B["source_audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>frame_count · INT<br/>duration_seconds · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Source Media Window / 来源视频窗口 (EXP/T8) · 接线图](art/node-283.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,15 +84,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DialogueBoundaryAnalyzerT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Dialogue Boundary Analyzer / 对白边界分析 (EXP/T8)"]
-    A["asr_model_directory · STRING<br/>audio · AUDIO<br/>beam_size · INT<br/>cpu_threads · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["transcript · STRING<br/>unique_target_found · BOOLEAN<br/>clean_exact · BOOLEAN<br/>speech_start_seconds · FLOAT<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Dialogue Boundary Analyzer / 对白边界分析 (EXP/T8) · 接线图](art/node-284.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,17 +111,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DialogueSafeMasterT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Dialogue Safe Master / 对白安全混音 (EXP/T8)"]
-    A["ambience_fit_policy · COMBO<br/>ambience_gain_db · FLOAT<br/>duck_background · FLOAT<br/>loop_crossfade_seconds · FLOAT<br/>另有 11 项"] -->|必填| N
-    B["ambience_audio · AUDIO<br/>music_audio · AUDIO<br/>sfx_audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["master_audio · AUDIO<br/>speech_stem · AUDIO<br/>background_stem · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Dialogue Safe Master / 对白安全混音 (EXP/T8) · 接线图](art/node-285.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -188,15 +144,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DialogueScriptT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Dialogue Script / 对话脚本 (EXP/T8)"]
-    A["default_language · COMBO<br/>default_space · COMBO<br/>script · STRING<br/>script_format · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["dialogue_plan · H3_T8_SPEECH_PLAN<br/>plan_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Dialogue Script / 对话脚本 (EXP/T8) · 接线图](art/node-286.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +162,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DialogueTurnSelectT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Dialogue Turn Select / 选择对白句 (EXP/T8)"]
-    A["dialogue_plan · H3_T8_SPEECH_PLAN<br/>turn_index · INT"] -->|必填| N
-    N -->|输出| Z["voice_profile · H3_T8_VOICE_PROFILE<br/>speech_plan · H3_T8_SPEECH_PLAN<br/>spoken_text · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Dialogue Turn Select / 选择对白句 (EXP/T8) · 接线图](art/node-287.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,17 +179,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3JointDialogueConditioningT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Joint Dialogue Conditioning / 多人同段条件 (EXP/T8)"]
-    A["audio_vae · VAE<br/>clip · CLIP<br/>dialogue_plan · H3_T8_SPEECH_PLAN<br/>render_seconds · FLOAT<br/>另有 4 项"] -->|必填| N
-    B["speech_guard · H3_T8_SPEECH_GUARD"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>av_latent · LATENT<br/>conditioned_prompt · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Joint Dialogue Conditioning / 多人同段条件 (EXP/T8) · 接线图](art/node-288.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -273,15 +203,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SpeechGuardT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Speech Abnormal-Exit Guard / 异常释放保护 (EXP/T8)"]
-    A["error_release_policy · COMBO"] -->|必填| N
-    N -->|输出| Z["speech_guard · H3_T8_SPEECH_GUARD<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Speech Abnormal-Exit Guard / 异常释放保护 (EXP/T8) · 接线图](art/node-289.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -295,15 +217,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SpeechADRFitT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Speech ADR Exact Fit / 配音精确时长 (EXP/T8)"]
-    A["audio · AUDIO<br/>fit_mode · COMBO<br/>maximum_rate · FLOAT<br/>minimum_rate · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Speech ADR Exact Fit / 配音精确时长 (EXP/T8) · 接线图](art/node-290.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

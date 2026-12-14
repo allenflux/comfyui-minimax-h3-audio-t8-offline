@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3AVDecodeSafetyT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 AV Decode Safety / 音视频安全解码 (T8 Advanced)"]
-    A["audio_vae · VAE<br/>av_latent · LATENT<br/>enforcement · COMBO<br/>maximum_estimated_output_mib · FLOAT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>generated_audio · AUDIO<br/>video_latent · LATENT<br/>audio_latent · LATENT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 AV Decode Safety / 音视频安全解码 (T8 Advanced) · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,15 +47,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MultiRateSamplerEXPT8`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Multi-Rate Sampler (EXP/T8)"]
-    A["audio_steps · INT<br/>av_latent · LATENT<br/>model · MODEL<br/>shift_audio · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Multi-Rate Sampler (EXP/T8) · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -83,17 +67,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ScheduledDriveAudioInjectionT8Advanced`　·　菜单 `T8/MiniMax H3/Audio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Scheduled Drive Audio Injection (T8 Advanced)"]
-    A["allow_unverified_patch_stack · BOOLEAN<br/>audio_vae · VAE<br/>av_latent · LATENT<br/>drive_audio · AUDIO<br/>另有 11 项"] -->|必填| N
-    B["final_audio · AUDIO<br/>scheduler · COMBO"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>av_latent · LATENT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Scheduled Drive Audio Injection (T8 Advanced) · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +101,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AttentionHooksT8Advanced`　·　菜单 `T8/MiniMax H3/Compatibility/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Attention Hooks (T8 Advanced)"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Attention Hooks (T8 Advanced) · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +115,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TimedImageReferenceT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Timed Image Reference (Advanced/T8)"]
-    A["clip · CLIP<br/>image · IMAGE<br/>image_size · COMBO<br/>prompt_tag · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["clip · CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Timed Image Reference (Advanced/T8) · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +132,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TimedVideoReferenceT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Timed Video Reference (Advanced EXP/T8)"]
-    A["analysis_fps · FLOAT<br/>clip · CLIP<br/>prompt_tag · STRING<br/>source_fps · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["clip · CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Timed Video Reference (Advanced EXP/T8) · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,15 +151,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CADSVisualReferenceT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 CADS Visual Reference Annealing (Advanced EXP)"]
-    A["model · MODEL<br/>noise_mode · COMBO<br/>noise_scale · FLOAT<br/>rescale_mix · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 CADS Visual Reference Annealing (Advanced EXP) · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,17 +171,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3KeyframePlanT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Keyframe Plan / 中间关键帧计划 (Advanced)"]
-    A["enabled · BOOLEAN<br/>image · IMAGE<br/>position · FLOAT<br/>position_mode · COMBO<br/>另有 2 项"] -->|必填| N
-    B["previous_plan · H3_T8_KEYFRAME_PLAN"] -->|可选| N
-    N -->|输出| Z["keyframe_plan · H3_T8_KEYFRAME_PLAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Keyframe Plan / 中间关键帧计划 (Advanced) · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -258,15 +190,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayWindowTextEXPT8`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Long Relay · 窗口文本策略 (T8 EXP)"]
-    A["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>text_policy · COMBO"] -->|必填| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Long Relay · 窗口文本策略 (T8 EXP) · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -281,17 +205,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MultiKeyframeConditioningT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Multi-Keyframe Conditioning / 多关键帧条件 (Advanced)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_vae · VAE<br/>另有 15 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>keyframe_plan · H3_T8_KEYFRAME_PLAN<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>av_latent · LATENT<br/>mux_audio · AUDIO<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Multi-Keyframe Conditioning / 多关键帧条件 (Advanced) · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

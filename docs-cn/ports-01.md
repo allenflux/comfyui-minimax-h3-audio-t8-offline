@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3FastH3V2SetupEXPT8`　·　菜单 `MiniMax H3 T8/Speed/Experimental`
 
-```mermaid
-flowchart LR
-    N["FastH3 V2 · 8-Step Recipe (T8 EXP)"]
-    A["av_latent · LATENT<br/>min_tokens · INT<br/>model · MODEL<br/>profile · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FastH3 V2 · 8-Step Recipe (T8 EXP) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +40,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FastH3V2RuntimeAuditEXPT8`　·　菜单 `MiniMax H3 T8/Speed/Experimental`
 
-```mermaid
-flowchart LR
-    N["FastH3 V2 · Actual Dispatch Audit (T8 EXP)"]
-    A["model · MODEL<br/>sampled_av_latent · LATENT"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FastH3 V2 · Actual Dispatch Audit (T8 EXP) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +55,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolEngineDraftToLTXT8Advanced`　·　菜单 `T8/MiniMax H3/Acceleration/Experimental`
 
-```mermaid
-flowchart LR
-    N["H3 Super  Draft to LTX Refiner / H3草稿转LTX二阶段 (Advanced/T8)"]
-    A["fps · FLOAT<br/>frame_policy · COMBO<br/>frames · IMAGE<br/>target_height · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["ltx_encoder_frames · IMAGE<br/>encoder_width · INT<br/>encoder_height · INT<br/>kept_frames · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Super: Draft to LTX Refiner / H3草稿转LTX二阶段 (Advanced/T8) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,15 +78,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolEngineLTXRefinerSetupT8Advanced`　·　菜单 `T8/MiniMax H3/Acceleration/Experimental`
 
-```mermaid
-flowchart LR
-    N["H3 Super  LTX-2.5 3-Step Refiner Setup (Advanced/T8)"]
-    A["attention_backend · COMBO<br/>enabled · BOOLEAN<br/>kernel_precision · COMBO<br/>min_tokens · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>refiner_lora_strength · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Super: LTX-2.5 3-Step Refiner Setup (Advanced/T8) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,15 +100,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolEngineLTXIdentityRefinerSetupT8Advanced`　·　菜单 `T8/MiniMax H3/Acceleration/Experimental`
 
-```mermaid
-flowchart LR
-    N["H3 Super  LTX-2.5 Low-Sigma Identity Refiner / LTX低Sigma保脸细化 (Advanced/T8)"]
-    A["attention_backend · COMBO<br/>enabled · BOOLEAN<br/>kernel_precision · COMBO<br/>manual_sigmas · STRING<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>refiner_lora_strength · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Super: LTX-2.5 Low-Sigma Identity Refiner / LTX低Sigma保脸细化 (Advanced/T8) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,15 +124,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolEngineTAEHVDecodeT8Advanced`　·　菜单 `T8/MiniMax H3/Acceleration/Experimental`
 
-```mermaid
-flowchart LR
-    N["H3 Super  TAEHV Decode / TAEHV解码 (Advanced/T8)"]
-    A["execution_mode · COMBO<br/>latent · LATENT<br/>precision · COMBO<br/>taehv · T8_SOL_ENGINE_TAEHV"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Super: TAEHV Decode / TAEHV解码 (Advanced/T8) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +141,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolEngineTAEHVLoaderT8Advanced`　·　菜单 `T8/MiniMax H3/Acceleration/Experimental`
 
-```mermaid
-flowchart LR
-    N["H3 Super  TAEHV Wide Loader / TAEHV宽模型加载 (Advanced/T8)"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["taehv · T8_SOL_ENGINE_TAEHV"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Super: TAEHV Wide Loader / TAEHV宽模型加载 (Advanced/T8) · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -210,15 +154,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolEngineTAEHVEncodeT8Advanced`　·　菜单 `T8/MiniMax H3/Acceleration/Experimental`
 
-```mermaid
-flowchart LR
-    N["TAEHV Encode (Legacy/Diagnostic) / TAEHV编码 旧兼容/诊断"]
-    A["execution_mode · COMBO<br/>frames · IMAGE<br/>precision · COMBO<br/>taehv · T8_SOL_ENGINE_TAEHV"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TAEHV Encode (Legacy/Diagnostic) / TAEHV编码（旧兼容/诊断） · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,15 +171,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TRTVAECheckEXPT8`　·　菜单 `T8/MiniMax H3/Acceleration/TRT VAE`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 TRT VAE 安装检查 (T8 EXP)"]
-    A["runtime_directory · STRING"] -->|必填| N
-    N -->|输出| Z["files_present · BOOLEAN<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 TRT VAE 安装检查 (T8 EXP) · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,15 +188,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TRTVAECompileEXPT8`　·　菜单 `T8/MiniMax H3/Acceleration/TRT VAE`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 TRT VAE 本机编译 (T8 EXP)"]
-    A["kind · COMBO<br/>runtime_directory · STRING<br/>timeout_seconds · INT"] -->|必填| N
-    N -->|输出| Z["engine_directory · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 TRT VAE 本机编译 (T8 EXP) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

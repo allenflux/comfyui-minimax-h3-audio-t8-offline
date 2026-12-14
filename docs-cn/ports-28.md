@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-27.md)　·　[下一页](ports-29.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3SPEEDPlanT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Plan / 渐进分辨率计划 (Advanced)"]
-    A["delta · FLOAT<br/>fallback_policy · COMBO<br/>height · INT<br/>manual_transition_sigmas · STRING<br/>另有 7 项"] -->|必填| N
-    B["spectrum_profile · H3_T8_SPEED_PROFILE"] -->|可选| N
-    N -->|输出| Z["speed_plan · H3_T8_SPEED_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Plan / 渐进分辨率计划 (Advanced) · 接线图](art/node-271.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -56,17 +46,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDSpectrumDatasetAccumulateT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Spectrum Dataset Accumulate / 频谱数据集累积 (Advanced)"]
-    A["batch_id · STRING<br/>checkpoint_fingerprint · STRING<br/>max_temporal_samples · INT<br/>task_family · COMBO<br/>另有 2 项"] -->|必填| N
-    B["dataset_provenance_json · STRING<br/>previous_dataset · H3_T8_SPEED_SPECTRUM_DATASET<br/>source_entry_json · STRING"] -->|可选| N
-    N -->|输出| Z["spectrum_dataset · H3_T8_SPEED_SPECTRUM_DATASET<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Spectrum Dataset Accumulate / 频谱数据集累积 (Advanced) · 接线图](art/node-272.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,17 +68,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDSpectrumDatasetFileT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Spectrum Dataset File / 频谱数据集文件 (Advanced)"]
-    A["confirm_write · BOOLEAN<br/>dataset_name · STRING<br/>mode · COMBO<br/>overwrite · BOOLEAN"] -->|必填| N
-    B["spectrum_dataset · H3_T8_SPEED_SPECTRUM_DATASET"] -->|可选| N
-    N -->|输出| Z["spectrum_dataset · H3_T8_SPEED_SPECTRUM_DATASET<br/>file_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Spectrum Dataset File / 频谱数据集文件 (Advanced) · 接线图](art/node-273.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,15 +89,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDSpectrumDatasetFinalizeT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Spectrum Dataset Finalize / 频谱数据集定稿 (Advanced)"]
-    A["minimum_independent_clips · INT<br/>minimum_r_squared · FLOAT<br/>profile_name · STRING<br/>spectrum_dataset · H3_T8_SPEED_SPECTRUM_DATASET"] -->|必填| N
-    N -->|输出| Z["spectrum_profile · H3_T8_SPEED_PROFILE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Spectrum Dataset Finalize / 频谱数据集定稿 (Advanced) · 接线图](art/node-274.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -144,15 +106,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDSpectrumHarvesterT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Spectrum Harvester / 空间频谱标定 (Advanced)"]
-    A["checkpoint_fingerprint · STRING<br/>independent_clip_count · INT<br/>max_temporal_samples · INT<br/>minimum_r_squared · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["spectrum_profile · H3_T8_SPEED_PROFILE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Spectrum Harvester / 空间频谱标定 (Advanced) · 接线图](art/node-275.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -173,17 +127,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDSourceT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Stage Source / 分阶段条件源 (Advanced)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_vae · VAE<br/>另有 11 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>last_frame · IMAGE<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["speed_source · H3_T8_SPEED_SOURCE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Stage Source / 分阶段条件源 (Advanced) · 接线图](art/node-276.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -219,15 +163,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Whole-Chain Sampler / 整链采样 (Advanced)"]
-    A["dct_chunk_size · INT<br/>execution_scope · COMBO<br/>model · MODEL<br/>seed · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>mux_audio · AUDIO<br/>conditioned_prompt · STRING<br/>media_map_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Whole-Chain Sampler / 整链采样 (Advanced) · 接线图](art/node-277.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,15 +186,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DualClockAYSScheduleT8Advanced`　·　菜单 `T8/MiniMax H3/Sampling/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Dual-Clock AYS Schedule Contract (Advanced EXP)"]
-    A["av_latent · LATENT<br/>manual_base_sigmas · STRING<br/>model · MODEL<br/>sampler_name · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Dual-Clock AYS Schedule Contract (Advanced EXP) · 接线图](art/node-278.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -282,15 +210,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SemanticBridgeApplyT8`　·　菜单 `T8/MiniMax H3/Semantic Bridge`
 
-```mermaid
-flowchart LR
-    N["H3 Semantic Bridge / 应用条件 (T8 EXP)"]
-    A["conditioning · CONDITIONING<br/>semantic_bridge · T8_SEMANTIC_BRIDGE"] -->|必填| N
-    N -->|输出| Z["conditioning · CONDITIONING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Semantic Bridge / 应用条件 (T8 EXP) · 接线图](art/node-279.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -305,15 +225,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SemanticBridgeConfigT8`　·　菜单 `T8/MiniMax H3/Semantic Bridge`
 
-```mermaid
-flowchart LR
-    N["H3 Semantic Bridge / 模型与设置 (T8 EXP)"]
-    A["alpha · FLOAT<br/>chunk_tokens · INT<br/>device · COMBO<br/>enabled · BOOLEAN<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["semantic_bridge · T8_SEMANTIC_BRIDGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Semantic Bridge / 模型与设置 (T8 EXP) · 接线图](art/node-280.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

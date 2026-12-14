@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,13 +21,7 @@
 
 工作流标识 `MiniMaxH3TAEH3PreviewCapabilityT8Advanced`　·　菜单 `T8/MiniMax H3/Diagnostics/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 TAEH3 Preview Capability / 快速预览能力 (Advanced EXP/T8)"]
-    N -->|输出| Z["available · BOOLEAN<br/>active · BOOLEAN<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 TAEH3 Preview Capability / 快速预览能力 (Advanced EXP/T8) · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +38,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TAEH3SamplingPreviewEXPT8`　·　菜单 `T8/MiniMax H3/Experimental`
 
-```mermaid
-flowchart LR
-    N["H3 一采动态预览 安全取消 TAEH3 EXP/T8"]
-    A["checkpoint · COMBO<br/>enabled · BOOLEAN<br/>fps · INT<br/>frames · INT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 一采动态预览＋安全取消（TAEH3 EXP/T8） · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +61,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PreparedVideoEXPT8`　·　菜单 `T8/MiniMax H3/Experimental Prepared Generation`
 
-```mermaid
-flowchart LR
-    N["Tao / LTX · 串行生成与解码 (T8 EXP)"]
-    A["chain_id · STRING<br/>noise_seed · INT<br/>prepared_bundle · T8_PREPARED_GENERATION_BUNDLE<br/>resume_existing · BOOLEAN<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Tao / LTX · 串行生成与解码 (T8 EXP) · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +82,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PreparedGenerationBundleEXPT8`　·　菜单 `T8/MiniMax H3/Experimental Prepared Generation`
 
-```mermaid
-flowchart LR
-    N["Tao / LTX · 读取已准备生成输入 (T8 EXP)"]
-    A["prepared_bundle_path · STRING"] -->|必填| N
-    N -->|输出| Z["prepared_bundle · T8_PREPARED_GENERATION_BUNDLE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Tao / LTX · 读取已准备生成输入 (T8 EXP) · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +96,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LTXLatentAdapterEXPT8`　·　菜单 `T8/MiniMax H3/Latent`
 
-```mermaid
-flowchart LR
-    N["H3   LTX 视频潜空间 / Learned Adapter (T8 EXP)"]
-    A["device · COMBO<br/>frame_policy · COMBO<br/>h3_latent · LATENT<br/>model_directory · STRING<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["ltx_video_latent · LATENT<br/>original_h3_av · LATENT<br/>output_frames · INT<br/>output_fps · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 → LTX 视频潜空间 / Learned Adapter (T8 EXP) · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +122,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LatentUpscaleBy32T8`　·　菜单 `T8/MiniMax H3/Latent`
 
-```mermaid
-flowchart LR
-    N["Latent Upscale by 32 / 32整除潜空间放大 (T8)"]
-    A["alignment_policy · COMBO<br/>latent · LATENT<br/>pixels_per_latent · COMBO<br/>scale_by · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["latent · LATENT<br/>width · INT<br/>height · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Upscale by 32 / 32整除潜空间放大 (T8) · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -188,17 +142,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SubjectSafeRGBCompositeT8Advanced`　·　菜单 `T8/MiniMax H3/Latent Upscale/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Subject-Safe RGB Composite / 人物安全RGB合成 (v8 Advanced EXP)"]
-    A["accept_candidate · BOOLEAN<br/>base_frames · IMAGE<br/>chunk_frames · INT<br/>mask_frame_policy · COMBO<br/>另有 7 项"] -->|必填| N
-    B["audio · AUDIO<br/>protect_mask · MASK"] -->|可选| N
-    N -->|输出| Z["selected · IMAGE<br/>candidate · IMAGE<br/>source · IMAGE<br/>used_alpha · MASK<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Subject-Safe RGB Composite / 人物安全RGB合成 (v8 Advanced EXP) · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,15 +172,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AVLatentBuilderT8Advanced`　·　菜单 `T8/MiniMax H3/Latent/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 AV Latent Builder (T8 Advanced)"]
-    A["audio_latent · LATENT<br/>video_latent · LATENT"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 AV Latent Builder (T8 Advanced) · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,15 +186,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LearnedLatentUpscaleT8Advanced`　·　菜单 `T8/MiniMax H3/Latent/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Learned Latent Upscale / H3学习型潜空间放大 (Advanced)"]
-    A["aspect_policy · COMBO<br/>av_latent · LATENT<br/>max_anisotropy · FLOAT<br/>model_name · COMBO<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>width · INT<br/>height · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Learned Latent Upscale / H3学习型潜空间放大 (Advanced) · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -284,15 +212,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LearnedTwoPassParityPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Latent/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Learned Two-Pass Parity Plan / H3学习放大原版二采计划 (Advanced)"]
-    A["base_steps · INT<br/>coarse_steps · INT<br/>model · MODEL<br/>refine_steps · INT"] -->|必填| N
-    N -->|输出| Z["coarse_sigmas · SIGMAS<br/>refine_sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Learned Two-Pass Parity Plan / H3学习放大原版二采计划 (Advanced) · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

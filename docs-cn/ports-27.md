@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-26.md)　·　[下一页](ports-28.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3RAFTMaskPropagationT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Optical Flow`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 RAFT Mask Propagation / 光流遮罩传播 (Advanced)"]
-    A["analysis_max_side · COMBO<br/>consistency_threshold · FLOAT<br/>extend_edges · BOOLEAN<br/>frames · IMAGE<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["propagated_masks · MASK<br/>confidence_masks · MASK<br/>preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 RAFT Mask Propagation / 光流遮罩传播 (Advanced) · 接线图](art/node-261.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,15 +49,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RAFTMotionAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Optical Flow`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 RAFT Motion Audit / 光流运动审计 (Advanced)"]
-    A["analysis_max_side · COMBO<br/>consistency_check · BOOLEAN<br/>frames · IMAGE<br/>model_name · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["flow_preview · IMAGE<br/>report_json · STRING<br/>mean_motion_px · FLOAT<br/>p95_motion_px · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 RAFT Motion Audit / 光流运动审计 (Advanced) · 接线图](art/node-262.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -92,15 +76,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RavenGuardedLoaderT8Advanced`　·　菜单 `T8/MiniMax H3/RAVEN Streaming/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 RAVEN Guarded Loader / 受保护加载器 (Advanced EXP/T8)"]
-    A["enforcement · COMBO<br/>lora_name · COMBO<br/>unet_name · COMBO<br/>weight_dtype · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 RAVEN Guarded Loader / 受保护加载器 (Advanced EXP/T8) · 接线图](art/node-263.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +93,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RavenRequestAuditT8Advanced`　·　菜单 `T8/MiniMax H3/RAVEN Streaming/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 RAVEN Request Audit / 流式请求审计 (Advanced EXP/T8)"]
-    A["allow_experimental_over_192 · BOOLEAN<br/>audio_shift · FLOAT<br/>enforcement · COMBO<br/>kv_cache_storage · COMBO<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>latent · LATENT<br/>compatible · BOOLEAN<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 RAVEN Request Audit / 流式请求审计 (Advanced EXP/T8) · 接线图](art/node-264.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,15 +121,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RavenStreamingProfileT8Advanced`　·　菜单 `T8/MiniMax H3/RAVEN Streaming/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 RAVEN Streaming Profile / 流式参数配置 (Advanced EXP/T8)"]
-    A["manual_audio_shift · FLOAT<br/>manual_kv_cache_storage · COMBO<br/>manual_sink · INT<br/>manual_steps · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["steps · INT<br/>video_shift · FLOAT<br/>audio_shift · FLOAT<br/>sink · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 RAVEN Streaming Profile / 流式参数配置 (Advanced EXP/T8) · 接线图](art/node-265.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,17 +146,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LanPaintAVCompositeT8Advanced`　·　菜单 `T8/MiniMax H3/Repair/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 LanPaint AV Composite / 原片音画回贴 (Advanced)"]
-    A["audio_crossfade_seconds · FLOAT<br/>audio_intervals · STRING<br/>repaired_audio · AUDIO<br/>repaired_frames · IMAGE<br/>另有 3 项"] -->|必填| N
-    B["video_mask · MASK"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE<br/>audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 LanPaint AV Composite / 原片音画回贴 (Advanced) · 接线图](art/node-266.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,17 +168,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LanPaintAVPrepareT8Advanced`　·　菜单 `T8/MiniMax H3/Repair/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 LanPaint AV Prepare / 音画局部重绘准备 (Advanced)"]
-    A["audio_intervals · STRING<br/>audio_vae · VAE<br/>frame_policy · COMBO<br/>frames · IMAGE<br/>另有 3 项"] -->|必填| N
-    B["video_mask · MASK"] -->|可选| N
-    N -->|输出| Z["av_latent · LATENT<br/>source_frames · IMAGE<br/>source_audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 LanPaint AV Prepare / 音画局部重绘准备 (Advanced) · 接线图](art/node-267.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,15 +191,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDModalityStableNoiseT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Modality-Stable AV Noise / AV独立随机噪声 (Advanced)"]
-    A["seed · INT"] -->|必填| N
-    N -->|输出| Z["noise · NOISE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Modality-Stable AV Noise / AV独立随机噪声 (Advanced) · 接线图](art/node-268.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -272,15 +204,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDCalibrationWindowT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Calibration Window / 画幅安全标定窗口 (Advanced)"]
-    A["frames · IMAGE<br/>height · INT<br/>length · INT<br/>resize_mode · COMBO<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>frame_count · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Calibration Window / 画幅安全标定窗口 (Advanced) · 接线图](art/node-269.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -301,15 +225,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SPEEDModelVAEFingerprintT8Advanced`　·　菜单 `T8/MiniMax H3/SPEED/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SPEED Model + VAE Fingerprint / 模型与VAE指纹 (Advanced)"]
-    A["checkpoint_name · COMBO<br/>video_vae_name · COMBO"] -->|必填| N
-    N -->|输出| Z["checkpoint_fingerprint · STRING<br/>vae_fingerprint · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SPEED Model + VAE Fingerprint / 模型与VAE指纹 (Advanced) · 接线图](art/node-270.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

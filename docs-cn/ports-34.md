@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-33.md)　·　[下一页](ports-35.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3SelectiveRepairComposeT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Selective Repair Compose / 修复合成 (Advanced)"]
-    A["audio_seam_policy · COMBO<br/>bridge_ms · FLOAT<br/>chain_id · STRING<br/>compose_mode · COMBO<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["output_video_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Selective Repair Compose / 修复合成 (Advanced) · 接线图](art/node-331.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,15 +44,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SelectiveRepairStageT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Selective Repair Stage / 修复暂存 (Advanced)"]
-    A["candidate_json_path · STRING<br/>repair_execution · H3_T8_REPAIR_EXECUTION"] -->|必填| N
-    N -->|输出| Z["staged_repair · H3_T8_REPAIR_STAGED<br/>candidate_video_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Selective Repair Stage / 修复暂存 (Advanced) · 接线图](art/node-332.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -76,15 +60,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SelectiveSegmentRepairT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Selective Segment Repair / 选择性分段重做 (Advanced)"]
-    A["context_after_frames · INT<br/>context_before_frames · INT<br/>manual_indices · STRING<br/>prompt_addendum · STRING<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["repair_plan · H3_T8_REPAIR_PLAN<br/>repair_plan_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Selective Segment Repair / 选择性分段重做 (Advanced) · 接线图](art/node-333.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +83,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SoundCanvasT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Sound Canvas / 声音画布 (Advanced)"]
-    A["allow_dialogue_overlap · BOOLEAN<br/>events_json · STRING<br/>no_unrequested_speech · BOOLEAN<br/>total_duration_seconds · FLOAT"] -->|必填| N
-    N -->|输出| Z["sound_canvas · H3_T8_SOUND_CANVAS<br/>h3_audio_prompt · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Sound Canvas / 声音画布 (Advanced) · 接线图](art/node-334.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +101,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3StudioShotSelectT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Studio Shot Select / 镜头选择 (Advanced)"]
-    A["shot_index · INT<br/>timeline · H3_T8_STUDIO_TIMELINE"] -->|必填| N
-    N -->|输出| Z["prompt_packet · H3_T8_PROMPT_PACKET<br/>compiled_prompt · STRING<br/>negative_prompt · STRING<br/>length · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Studio Shot Select / 镜头选择 (Advanced) · 接线图](art/node-335.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,17 +121,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3StudioTimelineT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Studio Timeline / 创作时间轴 (Advanced)"]
-    A["base_seed · INT<br/>default_aspect_ratio · STRING<br/>default_backend · COMBO<br/>default_duration_seconds · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["cast · H3_T8_UNIFIED_CAST<br/>sound_canvas · H3_T8_SOUND_CANVAS"] -->|可选| N
-    N -->|输出| Z["timeline · H3_T8_STUDIO_TIMELINE<br/>timeline_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Studio Timeline / 创作时间轴 (Advanced) · 接线图](art/node-336.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -195,15 +145,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3UnifiedCastT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Unified Cast / 统一角色表 (Advanced)"]
-    A["cast_json · STRING<br/>strict_identity · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["cast · H3_T8_UNIFIED_CAST<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Unified Cast / 统一角色表 (Advanced) · 接线图](art/node-337.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,17 +160,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ContextIRPromptCompilerT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["T8 Context IR Prompt Compiler / IR提示词编译 (Advanced)"]
-    A["aspect_ratio · STRING<br/>backend · COMBO<br/>context_ir · H3_T8_CONTEXT_IR<br/>duration_seconds · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["cast · H3_T8_UNIFIED_CAST<br/>cast_ids · STRING<br/>dialogue · STRING<br/>negative_prompt · STRING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["prompt_packet · H3_T8_PROMPT_PACKET<br/>compiled_prompt · STRING<br/>negative_prompt · STRING<br/>audio_prompt · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T8 Context IR Prompt Compiler / IR提示词编译 (Advanced) · 接线图](art/node-338.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -257,17 +189,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ContextIRProviderT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["T8 Context IR Provider / 参考语义理解 (Advanced)"]
-    A["api_key_env · STRING<br/>confirm_external_upload · BOOLEAN<br/>creative_brief · STRING<br/>endpoint · STRING<br/>另有 8 项"] -->|必填| N
-    B["audio_transcript · STRING<br/>exact_dialogue · STRING<br/>reference_images · IMAGE"] -->|可选| N
-    N -->|输出| Z["context_ir · H3_T8_CONTEXT_IR<br/>context_ir_json · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T8 Context IR Provider / 参考语义理解 (Advanced) · 接线图](art/node-339.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -298,17 +220,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptCompilerT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["T8 Video Prompt Compiler / 多后端提示词编译 (Advanced)"]
-    A["aspect_ratio · STRING<br/>backend · COMBO<br/>duration_seconds · FLOAT<br/>prompt · STRING<br/>另有 1 项"] -->|必填| N
-    B["cast · H3_T8_UNIFIED_CAST<br/>cast_ids · STRING<br/>creative_brief_json · STRING<br/>dialogue · STRING<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["prompt_packet · H3_T8_PROMPT_PACKET<br/>compiled_prompt · STRING<br/>negative_prompt · STRING<br/>audio_prompt · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T8 Video Prompt Compiler / 多后端提示词编译 (Advanced) · 接线图](art/node-340.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

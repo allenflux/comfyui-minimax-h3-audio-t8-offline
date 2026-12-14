@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-13.md)　·　[下一页](ports-15.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3LoRACompatibilityLoaderT8Advanced`　·　菜单 `T8/MiniMax H3/Model/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 LoRA Compatibility Loader (Advanced/T8)"]
-    A["lora_name · COMBO<br/>model · MODEL<br/>strength_model · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 LoRA Compatibility Loader (Advanced/T8) · 接线图](art/node-131.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +37,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ResidencyStrategyT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Residency Strategy / 低显存驻留策略 (Advanced EXP/T8)"]
-    A["policy_epoch · INT<br/>strategy · COMBO"] -->|必填| N
-    B["clip · CLIP<br/>model · MODEL"] -->|可选| N
-    N -->|输出| Z["vram_policy · H3_T8_VRAM_POLICY<br/>recommended_reserve_gib · FLOAT<br/>current_gate_pass · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Residency Strategy / 低显存驻留策略 (Advanced EXP/T8) · 接线图](art/node-132.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,15 +56,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ChunkFeedForwardT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Chunk FeedForward / 分块前馈 (Advanced EXP/T8)"]
-    A["chunks · INT<br/>model · MODEL<br/>seq_threshold · INT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Chunk FeedForward / 分块前馈 (Advanced EXP/T8) · 接线图](art/node-133.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -98,17 +72,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3EnvironmentAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Environment Audit / 环境兼容审计 (Advanced)"]
-    A["attention_backend · COMBO<br/>cache_backend · COMBO<br/>decode_mode · COMBO<br/>dynamic_vram_mode · COMBO<br/>另有 10 项"] -->|必填| N
-    B["model · MODEL<br/>positive · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["no_known_blocker · BOOLEAN<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Environment Audit / 环境兼容审计 (Advanced) · 接线图](art/node-134.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +104,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ExternalBlockSwapBridgeT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 External BlockSwap Bridge / 流式驻留桥接 (Advanced)"]
-    A["auto_vram · BOOLEAN<br/>block_to_swap · INT<br/>disk_workers · INT<br/>dtype · COMBO<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["block_swap_args · MINIMAX_H3_SWAP<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 External BlockSwap Bridge / 流式驻留桥接 (Advanced) · 接线图](art/node-135.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -173,15 +129,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HybridArtifactBuilderT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Hybrid Artifact Builder / 小型混合补丁构建 (Advanced)"]
-    A["hybrid_plan · H3_T8_HYBRID_PLAN"] -->|必填| N
-    N -->|输出| Z["hybrid_artifact · H3_T8_HYBRID_ARTIFACT<br/>artifact_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Hybrid Artifact Builder / 小型混合补丁构建 (Advanced) · 接线图](art/node-136.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -196,15 +144,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HybridArtifactMaintenanceT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Hybrid Artifact Maintenance / 混合补丁安全维护 (Advanced)"]
-    A["action · COMBO<br/>confirm_action · BOOLEAN<br/>hybrid_plan · H3_T8_HYBRID_PLAN<br/>operation_epoch · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["mutation_performed · BOOLEAN<br/>artifact_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Hybrid Artifact Maintenance / 混合补丁安全维护 (Advanced) · 接线图](art/node-137.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -225,17 +165,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HybridCompatibilityAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Hybrid Compatibility Audit / 混合模型组合兼容审计 (Advanced)"]
-    A["enforcement · COMBO<br/>minimum_commit_headroom_gib · FLOAT<br/>minimum_current_headroom_mib · FLOAT<br/>model · MODEL<br/>另有 1 项"] -->|必填| N
-    B["positive · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>compatible · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Hybrid Compatibility Audit / 混合模型组合兼容审计 (Advanced) · 接线图](art/node-138.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -255,17 +185,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HybridModelLoaderT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Hybrid Model Loader / 混合模型加载 (Advanced)"]
-    A["mode · COMBO<br/>quality_base · COMBO<br/>weight_dtype · COMBO"] -->|必填| N
-    B["hybrid_artifact · H3_T8_HYBRID_ARTIFACT<br/>vram_policy · H3_T8_VRAM_POLICY"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Hybrid Model Loader / 混合模型加载 (Advanced) · 接线图](art/node-139.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -283,17 +203,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HybridPairInspectorT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Hybrid Pair Inspector / 混合模型配对检查 (Advanced)"]
-    A["profile · COMBO<br/>quality_base · COMBO<br/>reference_overlay · COMBO<br/>verification · COMBO"] -->|必填| N
-    B["positive · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["hybrid_plan · H3_T8_HYBRID_PLAN<br/>compatible · BOOLEAN<br/>report · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Hybrid Pair Inspector / 混合模型配对检查 (Advanced) · 接线图](art/node-140.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

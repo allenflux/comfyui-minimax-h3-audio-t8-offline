@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-10.md)　·　[下一页](ports-12.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3LongVideoConditioningT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Long Video Conditioning / 长视频续写条件 (EXP/T8)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_vae · VAE<br/>另有 16 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>first_frame_reuse · COMBO<br/>另有 9 项"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>av_latent · LATENT<br/>mux_audio · AUDIO<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Long Video Conditioning / 长视频续写条件 (EXP/T8) · 接线图](art/node-101.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +72,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NativeLatentCheckpointLoadT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Native AV Latent Checkpoint Load / 原生音画Latent检查点加载 (Advanced EXP/T8)"]
-    A["checkpoint_path · STRING<br/>expected_file_sha256 · STRING<br/>expected_manifest_json · STRING<br/>hash_chunk_megabytes · INT"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>status · STRING<br/>resume_verified · BOOLEAN<br/>checkpoint_id · STRING<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Native AV Latent Checkpoint Load / 原生音画Latent检查点加载 (Advanced EXP/T8) · 接线图](art/node-102.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +95,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NativeLatentCheckpointSaveT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Native AV Latent Checkpoint Save / 原生音画Latent检查点保存 (Advanced EXP/T8)"]
-    A["av_latent · LATENT<br/>checkpoint_id · STRING<br/>confirm_save · BOOLEAN<br/>filename_prefix · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>status · STRING<br/>checkpoint_path · STRING<br/>file_sha256 · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Native AV Latent Checkpoint Save / 原生音画Latent检查点保存 (Advanced EXP/T8) · 接线图](art/node-103.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -146,15 +120,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NativeLatentContinuationConcatT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Native Latent Continuation Concat / 原生续段去重拼接 (Advanced EXP/T8)"]
-    A["audio_context_policy · COMBO<br/>conditioning_report_json · STRING<br/>continuation_segment · LATENT<br/>output_device · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>physical_frame_count · INT<br/>visible_frame_count · INT<br/>trim_tail_frames_after_decode · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Native Latent Continuation Concat / 原生续段去重拼接 (Advanced EXP/T8) · 接线图](art/node-104.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +143,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NativeLatentResumeManifestT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Native Latent Resume Manifest / 原生Latent恢复清单 (Advanced EXP/T8)"]
-    A["av_latent · LATENT<br/>checkpoint_id · STRING<br/>expected_manifest_json · STRING<br/>hash_chunk_megabytes · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["status · STRING<br/>resume_verified · BOOLEAN<br/>content_sha256 · STRING<br/>manifest_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Native Latent Resume Manifest / 原生Latent恢复清单 (Advanced EXP/T8) · 接线图](art/node-105.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,17 +163,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NativeLatentTimelineConcatT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Native Latent Timeline Concat / 原生时格拼接 (Advanced EXP/T8)"]
-    A["first_segment · LATENT<br/>output_device · COMBO<br/>require_identical_metadata · BOOLEAN<br/>second_segment · LATENT"] -->|必填| N
-    B["additional_segments · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["av_latent · LATENT<br/>total_frame_count · INT<br/>segment_count · INT<br/>audio_latent_steps · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Native Latent Timeline Concat / 原生时格拼接 (Advanced EXP/T8) · 接线图](art/node-106.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -236,15 +184,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NativeMaskedVideoContextT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Native Masked Video Context / 原生画面硬续接 Plan B (Advanced EXP/T8)"]
-    A["av_latent · LATENT<br/>conditioning_report_json · STRING<br/>context · H3_T8_CONTEXT<br/>planner_report_json · STRING"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>trim_context_frames · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Native Masked Video Context / 原生画面硬续接 Plan B (Advanced EXP/T8) · 接线图](art/node-107.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -262,15 +202,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NFERunContractT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 NFE Run Contract / 断点运行合约编译器 (Advanced EXP/T8)"]
-    A["conditioned_prompt · STRING<br/>conditioning_report · STRING<br/>hash_chunk_megabytes · INT<br/>media_map_json · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["run_contract_json · STRING<br/>contract_sha256 · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 NFE Run Contract / 断点运行合约编译器 (Advanced EXP/T8) · 接线图](art/node-108.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -289,15 +221,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoContextLoadT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Previous Context / 读取上一段上下文 (EXP/T8)"]
-    A["chain_id · STRING<br/>segment_index · INT"] -->|必填| N
-    N -->|输出| Z["context · H3_T8_CONTEXT<br/>has_context · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Previous Context / 读取上一段上下文 (EXP/T8) · 接线图](art/node-109.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -313,17 +237,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ProgressiveLongVideoEXPT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Progressive Long Video / 渐进双采长视频 (EXP/T8)"]
-    A["audio_bridge_ms · FLOAT<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_seam_policy · COMBO<br/>另有 33 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>model_hires · MODEL<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Progressive Long Video / 渐进双采长视频 (EXP/T8) · 接线图](art/node-110.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

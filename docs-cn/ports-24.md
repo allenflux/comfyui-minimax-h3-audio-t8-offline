@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-23.md)　·　[下一页](ports-25.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3ModelTimeBiasSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Smooth Model-Time Bias / 平滑模型时间偏置 (Advanced)"]
-    A["av_latent · LATENT<br/>bias · FLOAT<br/>bias_domain · COMBO<br/>end_progress · FLOAT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Smooth Model-Time Bias / 平滑模型时间偏置 (Advanced) · 接线图](art/node-231.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -53,15 +45,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SpatioTemporalGuidanceT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Spatio-Temporal Guidance / 时空引导 (Advanced)"]
-    A["double_blocks · STRING<br/>end_progress · FLOAT<br/>model · MODEL<br/>rescale · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Spatio-Temporal Guidance / 时空引导 (Advanced) · 接线图](art/node-232.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,15 +65,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TemporalDetailEnhanceT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Temporal Detail Enhance / 时序保护细节增强 (Advanced)"]
-    A["blur_radius · INT<br/>blur_sigma · FLOAT<br/>frame_chunk_size · INT<br/>frames · IMAGE<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Temporal Detail Enhance / 时序保护细节增强 (Advanced) · 接线图](art/node-233.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +87,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TwoPassDetailMixerT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Two-Pass Detail Mixer / 二采混合细节设置 (Advanced)"]
-    A["av_latent · LATENT<br/>bias · FLOAT<br/>bias_domain · COMBO<br/>bias_end_progress · FLOAT<br/>另有 18 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>actual_nfe · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Two-Pass Detail Mixer / 二采混合细节设置 (Advanced) · 接线图](art/node-234.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -158,17 +126,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceCastMergeT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Multi-Person`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Cast Merge / 2-3人角色表 (Advanced)"]
-    A["profile · H3_T8_MULTIFACE_CHARACTER_PROFILE"] -->|必填| N
-    B["previous_cast · H3_T8_MULTIFACE_CAST"] -->|可选| N
-    N -->|输出| Z["face_cast · H3_T8_MULTIFACE_CAST<br/>reference_contact_sheet · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Cast Merge / 2-3人角色表 (Advanced) · 接线图](art/node-235.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,15 +142,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceCharacterProfileT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Multi-Person`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Character Profile / 多人角色参考 (Advanced)"]
-    A["character_id · STRING<br/>reference_face_policy · COMBO<br/>reference_images · IMAGE"] -->|必填| N
-    N -->|输出| Z["character_profile · H3_T8_MULTIFACE_CHARACTER_PROFILE<br/>reference_preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Character Profile / 多人角色参考 (Advanced) · 接线图](art/node-236.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,15 +159,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceTrackAssignT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Multi-Person`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Track Assign / 轨迹绑定角色 (Advanced)"]
-    A["face_cast · H3_T8_MULTIFACE_CAST<br/>frames · IMAGE<br/>identity_mode · COMBO<br/>identity_samples_per_track · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["identity_assignment · H3_T8_MULTIFACE_IDENTITY_ASSIGNMENT<br/>assignment_preview · IMAGE<br/>report_json · STRING<br/>track_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Track Assign / 轨迹绑定角色 (Advanced) · 接线图](art/node-237.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -242,17 +184,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MultiFaceCompositeT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Multi-Person`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Multi-Face Composite / 多人候选合成 (Advanced)"]
-    A["accept_candidate · BOOLEAN<br/>base_frames · IMAGE<br/>candidate_window · IMAGE<br/>changed_mask · MASK<br/>另有 2 项"] -->|必填| N
-    B["previous_composite · H3_T8_MULTIFACE_COMPOSITE"] -->|可选| N
-    N -->|输出| Z["composited_frames · IMAGE<br/>composite_state · H3_T8_MULTIFACE_COMPOSITE<br/>report_json · STRING<br/>applied_job_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Multi-Face Composite / 多人候选合成 (Advanced) · 接线图](art/node-238.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -276,17 +208,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MultiFaceRepairJobT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Multi-Person`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Multi-Face Repair Job / 单角色修复任务 (Advanced)"]
-    A["analysis_chunk_frames · INT<br/>canvas_mode · COMBO<br/>center_smooth_window · INT<br/>character_id · STRING<br/>另有 9 项"] -->|必填| N
-    B["crop_scale_mode · COMBO<br/>target_face_px · FLOAT"] -->|可选| N
-    N -->|输出| Z["face_plan · H3_T8_FACE_REFINE_PARITY_PLAN<br/>base_window · IMAGE<br/>crops · IMAGE<br/>identity_references · IMAGE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Multi-Face Repair Job / 单角色修复任务 (Advanced) · 接线图](art/node-239.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -321,15 +243,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SAM31MultiPersonTrackT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Multi-Person`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SAM3.1 Multi-Person Track / 多人分色追踪 (Advanced)"]
-    A["analysis_max_side · COMBO<br/>conditioning · CONDITIONING<br/>detect_interval · INT<br/>detection_threshold · FLOAT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["track_plan · H3_T8_SAM31_MULTIFACE_TRACK_PLAN<br/>colored_preview · IMAGE<br/>report_json · STRING<br/>shot_count · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SAM3.1 Multi-Person Track / 多人分色追踪 (Advanced) · 接线图](art/node-240.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

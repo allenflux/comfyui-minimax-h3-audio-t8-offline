@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-24.md)　·　[下一页](ports-26.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3FaceRefineManual512RelativeBaselineT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine MANUAL512 REL Baseline / 人工验收512相对模式基线 (Advanced)"]
-    A["candidate_frames · IMAGE<br/>denoise_report_json · STRING<br/>face_plan · H3_T8_FACE_REFINE_PARITY_PLAN<br/>latent_report_json · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["candidate_frames · IMAGE<br/>baseline_report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine MANUAL512 REL Baseline / 人工验收512相对模式基线 (Advanced) · 接线图](art/node-241.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,15 +41,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineParityLatentT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Parity Latent / 原版机制Latent (Advanced)"]
-    A["allow_multi_shot_exp · BOOLEAN<br/>audio_policy · COMBO<br/>av_latent · LATENT<br/>crops · IMAGE<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Parity Latent / 原版机制Latent (Advanced) · 接线图](art/node-242.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -78,15 +62,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineParityPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Parity Plan / 原版机制规划 (Advanced)"]
-    A["analysis_chunk_frames · INT<br/>canvas_mode · COMBO<br/>center_smooth_window · INT<br/>confidence · FLOAT<br/>另有 15 项"] -->|必填| N
-    N -->|输出| Z["face_plan · H3_T8_FACE_REFINE_PARITY_PLAN<br/>crops · IMAGE<br/>reference_crop · IMAGE<br/>preview · IMAGE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Parity Plan / 原版机制规划 (Advanced) · 接线图](art/node-243.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +101,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineParityStitchT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Parity Stitch / 原版机制回贴 (Advanced)"]
-    A["base_frames · IMAGE<br/>blend · FLOAT<br/>colour_match · FLOAT<br/>face_plan · H3_T8_FACE_REFINE_PARITY_PLAN<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["candidate_frames · IMAGE<br/>changed_mask · MASK<br/>fallback_mask · MASK<br/>fallback_count · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Parity Stitch / 原版机制回贴 (Advanced) · 接线图](art/node-244.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -162,15 +130,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefinePerFrameDenoiseT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Per-Frame Denoise / 逐帧去噪 (Advanced)"]
-    A["av_latent · LATENT<br/>face_plan · H3_T8_FACE_REFINE_PARITY_PLAN<br/>face_px_large · FLOAT<br/>face_px_small · FLOAT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Per-Frame Denoise / 逐帧去噪 (Advanced) · 接线图](art/node-245.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,15 +154,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineQualityGateT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Quality Gate / 候选质量门 (Advanced)"]
-    A["base_frames · IMAGE<br/>candidate_frames · IMAGE<br/>changed_mask · MASK<br/>edge_fade_frames · INT<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["safe_candidate_frames · IMAGE<br/>accepted_change_mask · MASK<br/>rejected_frame_mask · MASK<br/>accepted_frame_count · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Quality Gate / 候选质量门 (Advanced) · 接线图](art/node-246.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,15 +182,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineSamplerMaskPatchV11T8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Parity`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Sampler-Mask Fix V1.1 / 采样遮罩修正 (Advanced)"]
-    A["av_latent · LATENT<br/>denoise_report_json · STRING<br/>enabled · BOOLEAN<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Sampler-Mask Fix V1.1 / 采样遮罩修正 (Advanced) · 接线图](art/node-247.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -256,15 +200,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineManualReviewT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Window`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Manual Review / 人工选择回贴 (Advanced)"]
-    A["accepted_subranges · STRING<br/>base_frames · IMAGE<br/>candidate_window_frames · IMAGE<br/>changed_mask · MASK<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["review_frames · IMAGE<br/>result_frames · IMAGE<br/>accepted_change_mask · MASK<br/>rejected_change_mask · MASK<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Manual Review / 人工选择回贴 (Advanced) · 接线图](art/node-248.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -292,17 +228,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineWindowExtractT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Window`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Window Extract / 合法窗口提取 (Advanced)"]
-    A["base_frames · IMAGE<br/>pad_policy · COMBO<br/>window_index · INT<br/>window_plan · H3_T8_FACE_REFINE_WINDOW_PLAN"] -->|必填| N
-    B["source_audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["render_frames · IMAGE<br/>render_audio · AUDIO<br/>window_mapping · H3_T8_FACE_REFINE_WINDOW_MAPPING<br/>source_start_seconds · FLOAT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Window Extract / 合法窗口提取 (Advanced) · 接线图](art/node-249.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -325,15 +251,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineWindowPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental/Face Refine Window`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Window Plan / 局部修脸窗口规划 (Advanced)"]
-    A["base_frames · IMAGE<br/>context_after_frames · INT<br/>context_before_frames · INT<br/>enabled · BOOLEAN<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["window_plan · H3_T8_FACE_REFINE_WINDOW_PLAN<br/>repair_mask_preview · MASK<br/>window_count · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Window Plan / 局部修脸窗口规划 (Advanced) · 接线图](art/node-250.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

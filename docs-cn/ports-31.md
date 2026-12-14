@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-30.md)　·　[下一页](ports-32.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3SpeechStudioT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Speech Studio / 一站式语音 (EXP/T8)"]
-    A["asr_language · COMBO<br/>asr_model_directory · STRING<br/>audio_vae · VAE<br/>clip · CLIP<br/>另有 23 项"] -->|必填| N
-    B["speech_guard · H3_T8_SPEECH_GUARD"] -->|可选| N
-    N -->|输出| Z["audio · AUDIO<br/>conditioned_prompt · STRING<br/>report_json · STRING<br/>generated_av_latent · LATENT<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Speech Studio / 一站式语音 (EXP/T8) · 接线图](art/node-301.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -78,17 +68,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SpeechVerifyT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Speech Verify   Align / ASR校验裁切 (EXP/T8)"]
-    A["asr_model_directory · STRING<br/>audio · AUDIO<br/>beam_size · INT<br/>cpu_threads · INT<br/>另有 13 项"] -->|必填| N
-    B["voice_profile · H3_T8_VOICE_PROFILE"] -->|可选| N
-    N -->|输出| Z["audio · AUDIO<br/>transcript · STRING<br/>text_similarity · FLOAT<br/>speaker_similarity · FLOAT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Speech Verify & Align / ASR校验裁切 (EXP/T8) · 接线图](art/node-302.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +103,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SpeechVRAMPreflightT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Speech VRAM Preflight / 显存预检 (EXP/T8)"]
-    A["block_when_currently_below_gate · BOOLEAN<br/>minimum_headroom_mib · FLOAT<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>current_gate_pass · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Speech VRAM Preflight / 显存预检 (EXP/T8) · 接线图](art/node-303.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,15 +122,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TimedAudioBedLockT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Timed Background Bed Lock / 分时背景底轨锁定 (EXP/T8)"]
-    A["audio_latent_fit_policy · COMBO<br/>audio_vae · VAE<br/>av_latent · LATENT<br/>background_audio · AUDIO<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>audio_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Timed Background Bed Lock / 分时背景底轨锁定 (EXP/T8) · 接线图](art/node-304.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +144,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VoiceLibraryDeleteT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Voice Library Delete / 删除音色 (EXP/T8)"]
-    A["confirm_delete · BOOLEAN<br/>library_name · STRING"] -->|必填| N
-    N -->|输出| Z["report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Voice Library Delete / 删除音色 (EXP/T8) · 接线图](art/node-305.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +160,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VoiceLibraryLoadT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Voice Library Load / 加载音色 (EXP/T8)"]
-    A["library_name · STRING"] -->|必填| N
-    N -->|输出| Z["voice_profile · H3_T8_VOICE_PROFILE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Voice Library Load / 加载音色 (EXP/T8) · 接线图](art/node-306.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,15 +176,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VoiceLibrarySaveT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Voice Library Save / 保存音色 (EXP/T8)"]
-    A["library_name · STRING<br/>replace_existing · BOOLEAN<br/>voice_profile · H3_T8_VOICE_PROFILE"] -->|必填| N
-    N -->|输出| Z["voice_profile · H3_T8_VOICE_PROFILE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Voice Library Save / 保存音色 (EXP/T8) · 接线图](art/node-307.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -254,17 +194,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VoiceProfileT8`　·　菜单 `T8/MiniMax H3/Speech/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Voice Profile / 音色资料 (EXP/T8)"]
-    A["highpass_60hz · BOOLEAN<br/>language · COMBO<br/>peak_limit_minus_3_dbfs · BOOLEAN<br/>reference_duration_seconds · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["reference_audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["voice_profile · H3_T8_VOICE_PROFILE<br/>prepared_reference_audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Voice Profile / 音色资料 (EXP/T8) · 接线图](art/node-308.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -288,15 +218,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FiveViewConditioningEXPT8`　·　菜单 `T8/MiniMax H3/Still/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Five-View Character Sheet (EXP/T8)"]
-    A["clip · CLIP<br/>prompt · STRING<br/>ref_image · IMAGE<br/>size · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>five_view_latent · LATENT<br/>conditioned_prompt · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Five-View Character Sheet (EXP/T8) · 接线图](art/node-309.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -316,15 +238,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FiveViewDecodeEXPT8`　·　菜单 `T8/MiniMax H3/Still/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Five-View Decode (EXP/T8)"]
-    A["five_view_latent · LATENT<br/>video_vae · VAE"] -->|必填| N
-    N -->|输出| Z["views_batch · IMAGE<br/>horizontal_sheet · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Five-View Decode (EXP/T8) · 接线图](art/node-310.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

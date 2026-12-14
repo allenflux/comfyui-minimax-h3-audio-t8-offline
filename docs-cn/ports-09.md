@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3TwoPassAudioAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Latent/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Two-Pass Audio Audit / H3二采音频硬校验 (Advanced)"]
-    A["expected_audio_strength · FLOAT<br/>fail_on_locked_mismatch · BOOLEAN<br/>locked_atol · FLOAT<br/>second_pass_input · LATENT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["verified_av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Two-Pass Audio Audit / H3二采音频硬校验 (Advanced) · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -49,17 +41,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TwoPassLatentReconcileT8Advanced`　·　菜单 `T8/MiniMax H3/Latent/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Two-Pass Latent Reconcile / H3二采潜空间协调 (Advanced)"]
-    A["audio_policy · COMBO<br/>highres_template · LATENT<br/>learned_latent · LATENT<br/>positive · CONDITIONING"] -->|必填| N
-    B["second_pass_audio_source · COMBO<br/>second_pass_audio_strength · FLOAT"] -->|可选| N
-    N -->|输出| Z["av_latent · LATENT<br/>positive · CONDITIONING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Two-Pass Latent Reconcile / H3二采潜空间协调 (Advanced) · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -79,15 +61,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TwoPassSigmaPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Latent/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Two-Pass Sigma Plan / H3二采Sigma计划 (Advanced)"]
-    A["coarse_steps · INT<br/>model · MODEL<br/>refine_steps · INT<br/>restart_base_noise · FLOAT"] -->|必填| N
-    N -->|输出| Z["coarse_sigmas · SIGMAS<br/>refine_sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Two-Pass Sigma Plan / H3二采Sigma计划 (Advanced) · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,15 +79,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoColorMatchT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Long Video Color Match / 长视频接缝颜色统一 (Advanced EXP/T8)"]
-    A["chain_id · STRING<br/>context · H3_T8_CONTEXT<br/>enabled · BOOLEAN<br/>frames · IMAGE<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["frames · IMAGE<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Long Video Color Match / 长视频接缝颜色统一 (Advanced EXP/T8) · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,17 +104,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoSeamDriftT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Long Video Seam Drift / 长视频接缝色彩漂移审计 (Advanced EXP/T8)"]
-    A["analysis_window_frames · INT<br/>boundary_frames_json · STRING<br/>color_contract · COMBO<br/>frames · IMAGE<br/>另有 8 项"] -->|必填| N
-    B["person_roi · MASK"] -->|可选| N
-    N -->|输出| Z["frames · IMAGE<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Long Video Seam Drift / 长视频接缝色彩漂移审计 (Advanced EXP/T8) · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +131,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoSamplingPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Long Video Tail/Second Pass Plan (Advanced EXP/T8)"]
-    A["extra_tail_steps · INT<br/>manual_sigmas · STRING<br/>mode · COMBO<br/>tail_spacing · COMBO"] -->|必填| N
-    N -->|输出| Z["sampling_plan · H3_T8_LONG_VIDEO_SAMPLING_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Long Video Tail/Second Pass Plan (Advanced EXP/T8) · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,15 +148,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoVoiceContextT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Long Video Voice Context / 长视频人物音色与句界 (Advanced EXP/T8)"]
-    A["chain_id · STRING<br/>context_frames · COMBO<br/>cross_boundary_policy · COMBO<br/>dialogue_timeline_json · STRING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["voice_context_plan · H3_T8_LONG_VIDEO_VOICE_CONTEXT_PLAN<br/>segment_prompts_json · STRING<br/>audio_pin_frames_json · STRING<br/>ready · BOOLEAN<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Long Video Voice Context / 长视频人物音色与句界 (Advanced EXP/T8) · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,15 +174,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoVoiceReviewGateT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Voice Context Review Gate / 首段人工确认门 (Advanced EXP/T8)"]
-    A["first_shot_approved · BOOLEAN<br/>voice_context_plan · H3_T8_LONG_VIDEO_VOICE_CONTEXT_PLAN"] -->|必填| N
-    N -->|输出| Z["segment_prompts_json · STRING<br/>audio_pin_frames_json · STRING<br/>released · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Voice Context Review Gate / 首段人工确认门 (Advanced EXP/T8) · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -259,17 +191,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FastH3V2DualModelLongVideoEXPT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["FastH3 V2 · Dual MODEL4+Upscale+4 Loop (T8 EXP)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_seam_policy · COMBO<br/>另有 44 项"] -->|必填| N
-    B["color_match · BOOLEAN<br/>color_match_mode · COMBO<br/>drive_audio · AUDIO<br/>final_audio · AUDIO<br/>另有 14 项"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_segments · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FastH3 V2 · Dual MODEL4+Upscale+4 Loop (T8 EXP) · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -354,15 +276,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoAcceptedContextLoadT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Accepted Context / 读取已接受上下文 (EXP/T8)"]
-    A["chain_id · STRING<br/>segment_index · INT"] -->|必填| N
-    N -->|输出| Z["context · H3_T8_CONTEXT<br/>has_context · BOOLEAN<br/>accepted_candidate_id · STRING<br/>manifest_revision · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Accepted Context / 读取已接受上下文 (EXP/T8) · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

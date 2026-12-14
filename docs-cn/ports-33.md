@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-32.md)　·　[下一页](ports-34.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3CreatorSynchronizedCompareT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Synchronized A/B / 同步候选对比 (Advanced/T8)"]
-    A["frames_a · IMAGE<br/>frames_b · IMAGE<br/>label_a · STRING<br/>label_b · STRING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["comparison_frames · IMAGE<br/>winner · STRING<br/>selected_seed · INT<br/>review_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Synchronized A/B / 同步候选对比 (Advanced/T8) · 接线图](art/node-321.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,17 +47,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorWorkspaceT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Workspace / 创作运行窗口 (Advanced/T8)"]
-    A["include_disabled_shots · BOOLEAN<br/>run_from_index · INT<br/>run_to_index · INT<br/>timeline · H3_T8_STUDIO_TIMELINE<br/>另有 1 项"] -->|必填| N
-    B["edit_plan · H3_T8_CREATOR_EDIT_PLAN"] -->|可选| N
-    N -->|输出| Z["workspace · H3_T8_CREATOR_WORKSPACE<br/>run_summary · STRING<br/>sidecar_json · STRING<br/>workspace_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Workspace / 创作运行窗口 (Advanced/T8) · 接线图](art/node-322.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +70,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorWorkspaceShotSelectT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Workspace Shot Select / 工作区镜头选择 (Advanced/T8)"]
-    A["run_position · INT<br/>variant_index · INT<br/>workspace · H3_T8_CREATOR_WORKSPACE"] -->|必填| N
-    N -->|输出| Z["prompt_packet · H3_T8_PROMPT_PACKET<br/>compiled_prompt · STRING<br/>negative_prompt · STRING<br/>length · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Workspace Shot Select / 工作区镜头选择 (Advanced/T8) · 接线图](art/node-323.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,15 +93,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorBackgroundStartT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator   Long Video Background Start / 创作工作区后台绑定 (Advanced/T8)"]
-    A["chain_id · STRING<br/>execution_mode · COMBO<br/>max_retries · INT<br/>release_policy · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["workspace · H3_T8_CREATOR_WORKSPACE<br/>chain_id · STRING<br/>auto_accept · BOOLEAN<br/>job_id · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator × Long Video Background Start / 创作工作区后台绑定 (Advanced/T8) · 接线图](art/node-324.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +115,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorBackgroundRunSelectT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator   Long Video Run Select / 按后台进度选择镜头 (Advanced/T8)"]
-    A["background_state_json · STRING<br/>variant_policy · COMBO<br/>workspace · H3_T8_CREATOR_WORKSPACE"] -->|必填| N
-    N -->|输出| Z["prompt_packet · H3_T8_PROMPT_PACKET<br/>compiled_prompt · STRING<br/>negative_prompt · STRING<br/>length · INT<br/>另有 8 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator × Long Video Run Select / 按后台进度选择镜头 (Advanced/T8) · 接线图](art/node-325.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,15 +143,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ReelDeliveryComposeT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Reel Delivery Compose / 成片合成 (Advanced)"]
-    A["confirm_compose · BOOLEAN<br/>crf · INT<br/>filename_prefix · STRING<br/>peak_policy · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["output_video_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Reel Delivery Compose / 成片合成 (Advanced) · 接线图](art/node-326.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -213,17 +163,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ReelDeliveryPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Reel Delivery Plan / 成片交付计划 (Advanced)"]
-    A["maximum_transition_buffer_mib · FLOAT<br/>maximum_transition_seconds · FLOAT<br/>project_id · STRING<br/>reel_json · STRING<br/>另有 1 项"] -->|必填| N
-    B["timeline · H3_T8_STUDIO_TIMELINE"] -->|可选| N
-    N -->|输出| Z["reel_plan · H3_T8_REEL_DELIVERY_PLAN<br/>total_frames · INT<br/>total_duration_seconds · FLOAT<br/>plan_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Reel Delivery Plan / 成片交付计划 (Advanced) · 接线图](art/node-327.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -246,15 +186,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RepairSegmentSelectT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Repair Segment Select / 重做段选择 (Advanced)"]
-    A["repair_index · INT<br/>repair_plan · H3_T8_REPAIR_PLAN"] -->|必填| N
-    N -->|输出| Z["compiled_prompt · STRING<br/>negative_prompt · STRING<br/>length · INT<br/>seed · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Repair Segment Select / 重做段选择 (Advanced) · 接线图](art/node-328.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -276,15 +208,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SelectiveRepairAcceptT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Selective Repair Accept / 修复接受 (Advanced)"]
-    A["accept_repair · BOOLEAN<br/>replace_existing · BOOLEAN<br/>staged_repair · H3_T8_REPAIR_STAGED"] -->|必填| N
-    N -->|输出| Z["repair_manifest_path · STRING<br/>accepted · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Selective Repair Accept / 修复接受 (Advanced) · 接线图](art/node-329.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -303,15 +227,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SelectiveRepairBindT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Selective Repair Bind / 修复绑定 (Advanced)"]
-    A["chain_id · STRING<br/>repair_index · INT<br/>repair_plan · H3_T8_REPAIR_PLAN"] -->|必填| N
-    N -->|输出| Z["repair_execution · H3_T8_REPAIR_EXECUTION<br/>compiled_prompt · STRING<br/>negative_prompt · STRING<br/>length · INT<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Selective Repair Bind / 修复绑定 (Advanced) · 接线图](art/node-330.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

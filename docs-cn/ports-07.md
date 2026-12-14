@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3QwenReferencePrefixCacheT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Qwen Reference Prefix Cache / 参考前缀缓存 (Advanced)"]
-    A["cache_epoch · INT<br/>clip · CLIP<br/>max_entries · INT<br/>maximum_cache_mib · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["clip · CLIP<br/>cache_handle · H3_T8_QWEN_PREFIX_CACHE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Qwen Reference Prefix Cache / 参考前缀缓存 (Advanced) · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +40,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VisualReferenceStrengthEXPT8`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Visual Reference Strength (EXP/T8)"]
-    A["positive · CONDITIONING<br/>reference_strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Visual Reference Strength (EXP/T8) · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +55,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FunControlApplyT8Advanced`　·　菜单 `T8/MiniMax H3/Control/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Fun ControlNet Apply (T8 Advanced)"]
-    A["control_kind · COMBO<br/>control_net · H3_T8_FUN_CONTROL<br/>control_video · IMAGE<br/>end_percent · FLOAT<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Fun ControlNet Apply (T8 Advanced) · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -106,15 +82,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FunControlLoaderT8Advanced`　·　菜单 `T8/MiniMax H3/Control/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Fun ControlNet Loader (T8 Advanced)"]
-    A["control_net_name · COMBO"] -->|必填| N
-    N -->|输出| Z["control_net · H3_T8_FUN_CONTROL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Fun ControlNet Loader (T8 Advanced) · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,15 +96,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TrajectoryControlPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Control/Experimental/Trajectory`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Trajectory Control Plan / 轨迹控制规划 (Advanced)"]
-    A["clip_policy · COMBO<br/>easing · COMBO<br/>fps · FLOAT<br/>height · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["trajectory_plan · H3_T8_TRAJECTORY_CONTROL_PLAN<br/>path_preview · IMAGE<br/>report_json · STRING<br/>object_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Trajectory Control Plan / 轨迹控制规划 (Advanced) · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -158,17 +118,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TrajectoryControlRenderT8Advanced`　·　菜单 `T8/MiniMax H3/Control/Experimental/Trajectory`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Trajectory Control Render / 轨迹控制视频 (Advanced)"]
-    A["background_level · FLOAT<br/>feather · FLOAT<br/>line_width · INT<br/>render_mode · COMBO<br/>另有 1 项"] -->|必填| N
-    B["reference_images · IMAGE<br/>reference_masks · MASK"] -->|可选| N
-    N -->|输出| Z["control_video · IMAGE<br/>trajectory_masks · MASK<br/>preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Trajectory Control Render / 轨迹控制视频 (Advanced) · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -190,15 +140,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NodeSourceDiagnosticT8`　·　菜单 `T8/MiniMax H3/Diagnostics`
 
-```mermaid
-flowchart LR
-    N["T8 节点来源 运行版本诊断"]
-    A["node_id · STRING"] -->|必填| N
-    N -->|输出| Z["说明 · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T8 节点来源／运行版本诊断 · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +156,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AudioSourceExplanationT8`　·　菜单 `T8/MiniMax H3/Diagnostics`
 
-```mermaid
-flowchart LR
-    N["T8 音频来源 缓存说明 只读"]
-    A["report_json · STRING"] -->|必填| N
-    N -->|输出| Z["说明 · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![T8 音频来源／缓存说明（只读） · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,13 +172,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3GenericLoopCapabilityT8Advanced`　·　菜单 `T8/MiniMax H3/Diagnostics/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Generic Loop Capability / 通用循环能力探针 (Advanced EXP/T8)"]
-    N -->|输出| Z["available · BOOLEAN<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Generic Loop Capability / 通用循环能力探针 (Advanced EXP/T8) · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -260,15 +188,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3OfficialRiskDiagnosticT8Advanced`　·　菜单 `T8/MiniMax H3/Diagnostics/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Official Risk Diagnostic / 官方问题证据诊断 (Advanced EXP/T8)"]
-    A["attention_backend · COMBO<br/>audio_report_json · STRING<br/>frame_report_json · STRING<br/>height · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["status · STRING<br/>risk_count · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Official Risk Diagnostic / 官方问题证据诊断 (Advanced EXP/T8) · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

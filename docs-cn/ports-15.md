@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-14.md)　·　[下一页](ports-16.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3LowVRAMAttentionT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Low VRAM Attention / 低显存注意力 (Advanced EXP/T8)"]
-    A["head_chunks · INT<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Low VRAM Attention / 低显存注意力 (Advanced EXP/T8) · 接线图](art/node-141.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ActivationChunkT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 MLP Activation Chunk / MLP激活分块 (Advanced)"]
-    A["block_end · INT<br/>block_start · INT<br/>chunk_rows · INT<br/>expected_height · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 MLP Activation Chunk / MLP激活分块 (Advanced) · 接线图](art/node-142.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +59,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TrajectoryCheckpointLoadT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Trajectory Checkpoint Load / 轨迹续跑 (Advanced)"]
-    A["checkpoint_path · STRING<br/>model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS"] -->|必填| N
-    N -->|输出| Z["checkpoint_latent · LATENT<br/>remaining_sigmas · SIGMAS<br/>report_json · STRING<br/>resume_noise · NOISE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Trajectory Checkpoint Load / 轨迹续跑 (Advanced) · 接线图](art/node-143.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -104,15 +80,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TrajectoryCheckpointSaveT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Trajectory Checkpoint Save / 轨迹保存 (Advanced)"]
-    A["checkpoint_name · STRING<br/>confirm_save · BOOLEAN<br/>latent · LATENT<br/>trajectory_contract · H3_T8_TRAJECTORY_PROBE"] -->|必填| N
-    N -->|输出| Z["checkpoint_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Trajectory Checkpoint Save / 轨迹保存 (Advanced) · 接线图](art/node-144.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -131,15 +99,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TrajectoryProbeT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Trajectory Probe / 采样轨迹探针 (Advanced)"]
-    A["av_latent · LATENT<br/>maximum_checkpoint_mib · FLOAT<br/>model · MODEL<br/>noise_seed · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["trajectory_contract · H3_T8_TRAJECTORY_PROBE<br/>high_sigmas · SIGMAS<br/>low_sigmas · SIGMAS<br/>report_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Trajectory Probe / 采样轨迹探针 (Advanced) · 接线图](art/node-145.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -162,15 +122,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VRAMPolicyT8Advanced`　·　菜单 `T8/MiniMax H3/Models/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 VRAM Policy / VBAR显存预留策略 (Advanced)"]
-    A["block_when_commit_below_gate · BOOLEAN<br/>clean_before_load · BOOLEAN<br/>external_margin_gib · FLOAT<br/>fixed_total_reserved_gib · FLOAT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["vram_policy · H3_T8_VRAM_POLICY<br/>current_gate_pass · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 VRAM Policy / VBAR显存预留策略 (Advanced) · 接线图](art/node-146.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,15 +146,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SafeAVSaveT8Advanced`　·　菜单 `T8/MiniMax H3/Output/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Safe AV Save / 安全音视频保存 (Advanced EXP/T8)"]
-    A["audio · AUDIO<br/>crf · INT<br/>filename_prefix · STRING<br/>images · IMAGE"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Safe AV Save / 安全音视频保存 (Advanced EXP/T8) · 接线图](art/node-147.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -222,15 +166,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ForwardSyncOptimizationT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Forward Sync Optimization (T8 Advanced)"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Forward Sync Optimization (T8 Advanced) · 接线图](art/node-148.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,15 +180,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VDNExecutionPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 OpenVDN Execution Plan (Advanced/T8)"]
-    A["av_latent · LATENT<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 OpenVDN Execution Plan (Advanced/T8) · 接线图](art/node-149.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -269,15 +197,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VDNModelComposerT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 OpenVDN Model Composer (Advanced/T8)"]
-    A["allow_structural_base · BOOLEAN<br/>model · MODEL<br/>stage · COMBO<br/>vdn_root · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 OpenVDN Model Composer (Advanced/T8) · 接线图](art/node-150.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

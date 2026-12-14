@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-11.md)　·　[下一页](ports-13.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3PromptRelayLongVideoConditioningT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Long Video Conditioning / 长视频分段路由条件 (Advanced)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_vae · VAE<br/>另有 18 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>first_frame_reuse · COMBO<br/>另有 9 项"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>av_latent · LATENT<br/>mux_audio · AUDIO<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Long Video Conditioning / 长视频分段路由条件 (Advanced) · 接线图](art/node-111.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,15 +74,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayLongVideoPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Long Video Window / 长视频绝对时间窗口 (Advanced)"]
-    A["context_frames · INT<br/>length · INT<br/>prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>segment_index · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>compiled_prompt · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Long Video Window / 长视频绝对时间窗口 (Advanced) · 接线图](art/node-112.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,15 +94,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoAcceptCandidateT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Review   Accept / 预览并接受候选 (EXP/T8)"]
-    A["accept_candidate · BOOLEAN<br/>candidate_json_path · STRING<br/>replace_policy · COMBO<br/>strict_chain_identity · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>accepted · BOOLEAN<br/>manifest_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Review & Accept / 预览并接受候选 (EXP/T8) · 接线图](art/node-113.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,15 +115,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoContextSaveT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Save AV Tail / 保存下一段上下文 (EXP/T8)"]
-    A["av_latent · LATENT<br/>chain_id · STRING<br/>model_id · STRING<br/>sampling_summary · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["context_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Save AV Tail / 保存下一段上下文 (EXP/T8) · 接线图](art/node-114.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,15 +136,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoCandidateSaveT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Save Candidate / 保存候选片段 (EXP/T8)"]
-    A["audio · AUDIO<br/>av_latent · LATENT<br/>bit_depth · COMBO<br/>candidate_id · STRING<br/>另有 12 项"] -->|必填| N
-    N -->|输出| Z["candidate_json_path · STRING<br/>candidate_video_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Save Candidate / 保存候选片段 (EXP/T8) · 接线图](art/node-115.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +166,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoPlannerT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Segment Planner / 长视频分段规划 (EXP/T8)"]
-    A["chain_id · STRING<br/>context_frames · COMBO<br/>is_final_segment · BOOLEAN<br/>minimum_render_frames · INT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["chain_id · STRING<br/>segment_index · INT<br/>length · INT<br/>context_frames · INT<br/>另有 6 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Segment Planner / 长视频分段规划 (EXP/T8) · 接线图](art/node-116.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,17 +194,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DualModelLongVideoEXPT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 双MODEL潜空间放大长视频 / Dual Model Long Video (EXP/T8)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_seam_policy · COMBO<br/>另有 49 项"] -->|必填| N
-    B["color_match · BOOLEAN<br/>color_match_mode · COMBO<br/>drive_audio · AUDIO<br/>final_audio · AUDIO<br/>另有 14 项"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_segments · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 双MODEL潜空间放大长视频 / Dual Model Long Video (EXP/T8) · 接线图](art/node-117.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -344,17 +284,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DanceMotionSourceEXPT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 舞蹈动作参考 / Dance Motion Source (EXP/T8)"]
-    A["source_fps_denominator · INT<br/>source_fps_numerator · INT<br/>source_frames · IMAGE<br/>source_start_seconds · FLOAT"] -->|必填| N
-    B["source_audio · AUDIO<br/>source_fps · FLOAT"] -->|可选| N
-    N -->|输出| Z["source_motion · H3_T8_DANCE_MOTION<br/>report_json · STRING<br/>aligned_original_audio · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 舞蹈动作参考 / Dance Motion Source (EXP/T8) · 接线图](art/node-118.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -374,15 +304,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LocalMVInNodeRendererT8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Local MV In-Node Renderer / 全本地MV内循环生成 (Advanced EXP/T8)"]
-    A["audio_vae · VAE<br/>base_seed · INT<br/>bit_depth · COMBO<br/>chain_id · STRING<br/>另有 17 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_scenes · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Local MV In-Node Renderer / 全本地MV内循环生成 (Advanced EXP/T8) · 接线图](art/node-119.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -422,15 +344,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LocalMVVocalLockRendererV2T8Advanced`　·　菜单 `T8/MiniMax H3/MV & Lip Sync/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Local MV Vocal Lock Renderer V2 / 独立人声锁定生成 (Advanced EXP/T8)"]
-    A["audio_vae · VAE<br/>base_seed · INT<br/>bit_depth · COMBO<br/>chain_id · STRING<br/>另有 18 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_scenes · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Local MV Vocal Lock Renderer V2 / 独立人声锁定生成 (Advanced EXP/T8) · 接线图](art/node-120.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

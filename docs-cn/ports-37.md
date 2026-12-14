@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-36.md)　·　[下一页](ports-38.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3VideoOutpaintCompatibilityAuditT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · 模型组合审计 (EXP)"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>ready · BOOLEAN<br/>compatibility_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · 模型组合审计 (EXP) · 接线图](art/node-361.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,17 +38,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VideoOutpaintCandidateT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · 生成首帧候选 (EXP)"]
-    A["candidate_name · STRING<br/>color_match · BOOLEAN<br/>model · MODEL<br/>prepared · T8_H3_OUTPAINT_PREPARED<br/>另有 4 项"] -->|必填| N
-    B["geometry_align · BOOLEAN<br/>source_mode · COMBO"] -->|可选| N
-    N -->|输出| Z["candidate · T8_H3_OUTPAINT_CANDIDATE<br/>first_frame · IMAGE<br/>candidate_report · STRING<br/>candidate_id · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · 生成首帧候选 (EXP) · 接线图](art/node-362.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -83,15 +65,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VideoOutpaintSelectCandidateT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · 确认所连候选 (EXP)"]
-    A["candidate · T8_H3_OUTPAINT_CANDIDATE<br/>confirm_selection · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["selected · T8_H3_OUTPAINT_SELECTED_CANDIDATE<br/>selection_report · STRING<br/>selection_id · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · 确认所连候选 (EXP) · 接线图](art/node-363.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +81,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VideoOutpaintLoadPreparedT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · 读取已准备缓存 (EXP)"]
-    A["plan · T8_H3_OUTPAINT_PLAN<br/>run_name · STRING"] -->|必填| N
-    N -->|输出| Z["prepared · T8_H3_OUTPAINT_PREPARED<br/>reload_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · 读取已准备缓存 (EXP) · 接线图](art/node-364.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,15 +96,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VideoOutpaintLoadCandidateT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · 读取已存候选 (EXP)"]
-    A["candidate_id · STRING<br/>candidate_name · STRING<br/>prepared · T8_H3_OUTPAINT_PREPARED"] -->|必填| N
-    N -->|输出| Z["candidate · T8_H3_OUTPAINT_CANDIDATE<br/>first_frame · IMAGE<br/>preview_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · 读取已存候选 (EXP) · 接线图](art/node-365.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +115,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VideoOutpaintLoadCompletedSelectionT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · 读取已完成选择 (EXP)"]
-    A["candidate_name · STRING<br/>prepared · T8_H3_OUTPAINT_PREPARED<br/>selection_id · STRING"] -->|必填| N
-    N -->|输出| Z["sampled · T8_H3_OUTPAINT_SELECTED_SAMPLED<br/>first_frame · IMAGE<br/>completed_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · 读取已完成选择 (EXP) · 接线图](art/node-366.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,15 +134,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3WorldActionTimelineT8Advanced`　·　菜单 `T8/MiniMax H3/World`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3-World Action Timeline / 动作时间线 (T8)"]
-    A["action_preset · COMBO<br/>custom_timeline_json · STRING"] -->|必填| N
-    N -->|输出| Z["action_plan · T8_H3_WORLD_ACTION_PLAN<br/>action_script_json · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3-World Action Timeline / 动作时间线 (T8) · 接线图](art/node-367.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +150,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3WorldI2VAConditioningT8Advanced`　·　菜单 `T8/MiniMax H3/World`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3-World I2VA 832 480 124 (T8)"]
-    A["action_plan · T8_H3_WORLD_ACTION_PLAN<br/>audio_vae · VAE<br/>clip · CLIP<br/>first_frame · IMAGE<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>av_latent · LATENT<br/>conditioned_prompt · STRING<br/>action_script_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3-World I2VA 832×480×124 (T8) · 接线图](art/node-368.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,15 +172,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3WorldModelComposerT8Advanced`　·　菜单 `T8/MiniMax H3/World`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3-World Model Composer / 模型组合 (T8)"]
-    A["compile_flex_attention · BOOLEAN<br/>lora_name · COMBO<br/>model · MODEL<br/>strength_model · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3-World Model Composer / 模型组合 (T8) · 接线图](art/node-369.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -263,15 +189,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3WorldSafeVideoSaveT8Advanced`　·　菜单 `T8/MiniMax H3/World`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3-World Safe Video Save / 安全视频保存 (T8)"]
-    A["audio · AUDIO<br/>crf · INT<br/>filename_prefix · STRING<br/>images · IMAGE"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3-World Safe Video Save / 安全视频保存 (T8) · 接线图](art/node-370.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

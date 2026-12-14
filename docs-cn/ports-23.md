@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-22.md)　·　[下一页](ports-24.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3EnhanceAVideoT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Enhance-A-Video / FETA (Advanced EXP)"]
-    A["end_video_progress · FLOAT<br/>g_hard_limit · FLOAT<br/>max_workspace_mib · INT<br/>mode · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>runtime · H3_T8_EAV_RUNTIME<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Enhance-A-Video / FETA (Advanced EXP) · 接线图](art/node-221.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -52,15 +44,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3EnhanceAVideoReferenceComposerT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Enhance-A-Video Ref2VA / Hybrid Composer (Advanced EXP)"]
-    A["end_video_progress · FLOAT<br/>g_hard_limit · FLOAT<br/>max_workspace_mib · INT<br/>mode · COMBO<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>runtime · H3_T8_EAV_RUNTIME<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Enhance-A-Video Ref2VA / Hybrid Composer (Advanced EXP) · 接线图](art/node-222.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +66,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3EnhanceAVideoAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Enhance-A-Video Runtime Audit (Advanced EXP)"]
-    A["av_latent · LATENT<br/>runtime · H3_T8_EAV_RUNTIME"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Enhance-A-Video Runtime Audit (Advanced EXP) · 接线图](art/node-223.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +83,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineConditioningT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Latent / 脸部二次生成条件 (Advanced)"]
-    A["allow_multi_shot_exp · BOOLEAN<br/>audio_policy · COMBO<br/>av_latent · LATENT<br/>crops · IMAGE<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["positive · CONDITIONING<br/>av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Latent / 脸部二次生成条件 (Advanced) · 接线图](art/node-224.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -136,15 +104,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefinePlanT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Plan / 远景脸修复规划 (Advanced)"]
-    A["analysis_chunk_frames · INT<br/>canvas_size · COMBO<br/>confidence · FLOAT<br/>crop_context_scale · FLOAT<br/>另有 14 项"] -->|必填| N
-    N -->|输出| Z["face_plan · H3_T8_FACE_REFINE_PLAN<br/>crops · IMAGE<br/>preview · IMAGE<br/>report_json · STRING<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Plan / 远景脸修复规划 (Advanced) · 接线图](art/node-225.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +140,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Sampler / 低去噪双时钟采样 (Advanced)"]
-    A["av_latent · LATENT<br/>denoise · FLOAT<br/>model · MODEL<br/>sampler_name · COMBO<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Sampler / 低去噪双时钟采样 (Advanced) · 接线图](art/node-226.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -211,15 +163,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FaceRefineStitchAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Face Refine Stitch Audit / 脸部回贴审计 (Advanced)"]
-    A["base_frames · IMAGE<br/>blend_strength · FLOAT<br/>color_match_strength · FLOAT<br/>face_plan · H3_T8_FACE_REFINE_PLAN<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["candidate_frames · IMAGE<br/>changed_mask · MASK<br/>fallback_mask · MASK<br/>fallback_count · INT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Face Refine Stitch Audit / 脸部回贴审计 (Advanced) · 接线图](art/node-227.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -247,15 +191,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RectifiedFlowRestartSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Joint AV RF Restart / 联合音画流重启 (Advanced)"]
-    A["av_latent · LATENT<br/>model · MODEL<br/>restart_seed · INT<br/>restart_steps · INT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Joint AV RF Restart / 联合音画流重启 (Advanced) · 接线图](art/node-228.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -278,17 +214,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionQualityAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Quality Audit / 高速动态质量审计 (Advanced)"]
-    A["fps · FLOAT<br/>frames · IMAGE<br/>freeze_delta_ceiling · FLOAT<br/>high_motion_delta_floor · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["face_mask · MASK"] -->|可选| N
-    N -->|输出| Z["risk_detected · BOOLEAN<br/>risk_range_count · INT<br/>risk_ranges_json · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Quality Audit / 高速动态质量审计 (Advanced) · 接线图](art/node-229.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -318,15 +244,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3MotionRepairPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Motion Repair Plan / 动态风险重做计划 (Advanced)"]
-    A["audit_report_json · STRING<br/>audit_scope · COMBO<br/>context_after_frames · INT<br/>context_before_frames · INT<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["repair_plan · H3_T8_REPAIR_PLAN<br/>repair_count · INT<br/>repair_plan_json · STRING<br/>mapping_report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Motion Repair Plan / 动态风险重做计划 (Advanced) · 接线图](art/node-230.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

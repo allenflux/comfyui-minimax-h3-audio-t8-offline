@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-34.md)　·　[下一页](ports-36.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3ClipProjCompatibilityAuditT8Advanced`　·　菜单 `T8/MiniMax H3/System/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 ClipProj Compatibility Audit / 小编码器投影审计 (Advanced/T8)"]
-    A["clip · CLIP<br/>encoder_architecture · COMBO<br/>encoder_family · COMBO<br/>encoder_quantization · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["clip · CLIP<br/>compatible · BOOLEAN<br/>decision · STRING<br/>plugin_version · STRING<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 ClipProj Compatibility Audit / 小编码器投影审计 (Advanced/T8) · 接线图](art/node-341.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -58,15 +50,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SolAttnCompatibilityAuditT8Advanced`　·　菜单 `T8/MiniMax H3/System/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Sol-Attn Compatibility Audit / 外部补丁所有权审计 (Advanced/T8)"]
-    A["allow_unreviewed_composition · BOOLEAN<br/>enforcement · COMBO<br/>expected_dense_blocks · STRING<br/>intended_route · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>compatible · BOOLEAN<br/>decision · STRING<br/>plugin_version · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Sol-Attn Compatibility Audit / 外部补丁所有权审计 (Advanced/T8) · 接线图](art/node-342.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -90,15 +74,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ChunkedTwoPassGlobalNoisePlanT8Advanced`　·　菜单 `T8/MiniMax H3/Upscale/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Chunked Two-Pass Global Noise Plan (v2 Advanced EXP/T8)"]
-    A["anchor_strength · FLOAT<br/>minimum_tile_size · INT<br/>model_name · COMBO<br/>overlap_blend · COMBO<br/>另有 12 项"] -->|必填| N
-    N -->|输出| Z["plan · T8_H3_CHUNKED_TWO_PASS_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Chunked Two-Pass Global Noise Plan (v2 Advanced EXP/T8) · 接线图](art/node-343.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,17 +103,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ChunkedTwoPassPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Upscale/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Chunked Two-Pass Plan (Advanced EXP/T8)"]
-    A["anchor_strength · FLOAT<br/>minimum_tile_size · INT<br/>model_name · COMBO<br/>overlap_blend · COMBO<br/>另有 11 项"] -->|必填| N
-    B["aspect_policy · COMBO<br/>max_anisotropy · FLOAT<br/>parity_report_json · STRING<br/>sampling_contract · COMBO<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["plan · T8_H3_CHUNKED_TWO_PASS_PLAN<br/>report_json · STRING<br/>width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Chunked Two-Pass Plan (Advanced EXP/T8) · 接线图](art/node-344.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,17 +141,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ChunkedTwoPassUpscaleT8Advanced`　·　菜单 `T8/MiniMax H3/Upscale/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Chunked Two-Pass Upscale (Advanced EXP/T8)"]
-    A["cfg · FLOAT<br/>conditioning · CONDITIONING<br/>latent · LATENT<br/>model · MODEL<br/>另有 4 项"] -->|必填| N
-    B["negative · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Chunked Two-Pass Upscale (Advanced EXP/T8) · 接线图](art/node-345.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,15 +163,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ChunkedTwoPassLowSigmaPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Upscale/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Complete First Pass + Low-Sigma Refine Plan (v3 Advanced EXP/T8)"]
-    A["anchor_strength · FLOAT<br/>minimum_tile_size · INT<br/>model_name · COMBO<br/>overlap_blend · COMBO<br/>另有 13 项"] -->|必填| N
-    N -->|输出| Z["plan · T8_H3_CHUNKED_TWO_PASS_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Complete First Pass + Low-Sigma Refine Plan (v3 Advanced EXP/T8) · 接线图](art/node-346.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +193,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3ChunkedTwoPassMaskedLowSigmaPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Upscale/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Mask-Preserving Low-Sigma Refine Plan (v4 Advanced EXP/T8)"]
-    A["anchor_strength · FLOAT<br/>minimum_tile_size · INT<br/>model_name · COMBO<br/>overlap_blend · COMBO<br/>另有 14 项"] -->|必填| N
-    N -->|输出| Z["plan · T8_H3_CHUNKED_TWO_PASS_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Mask-Preserving Low-Sigma Refine Plan (v4 Advanced EXP/T8) · 接线图](art/node-347.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -284,15 +224,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperVAE2xLoaderEXPT8`　·　菜单 `T8/MiniMax H3/VAE`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperVAE 2  加载 (T8 EXP)"]
-    A["absolute_path · STRING<br/>vae_name · COMBO"] -->|必填| N
-    N -->|输出| Z["video_vae · VAE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperVAE 2× 加载 (T8 EXP) · 接线图](art/node-348.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -307,15 +239,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3GlobalCoordinateTiledVAET8Advanced`　·　菜单 `T8/MiniMax H3/VAE/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Tiled VAE Coordinate Audit (T8 Advanced EXP)"]
-    A["mode · COMBO<br/>video_vae · VAE"] -->|必填| N
-    N -->|输出| Z["video_vae · VAE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Tiled VAE Coordinate Audit (T8 Advanced EXP) · 接线图](art/node-349.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -330,17 +254,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VideoOutpaintComposeT8`　·　菜单 `T8/MiniMax H3/Video Outpaint EXP`
 
-```mermaid
-flowchart LR
-    N["H3 Video Outpaint · Compose (EXP)"]
-    A["color_match · BOOLEAN<br/>output_name · STRING<br/>sampled · T8_H3_OUTPAINT_SAMPLED<br/>video_vae · VAE"] -->|必填| N
-    B["geometry_align · BOOLEAN<br/>source_mode · COMBO"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>delivery_report · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![H3 Video Outpaint · Compose (EXP) · 接线图](art/node-350.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

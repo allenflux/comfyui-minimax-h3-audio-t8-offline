@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-37.md)
 
@@ -12,17 +12,7 @@
 
 工作流标识 `SolAttnMiniMax`　·　菜单 `sol_attn`
 
-```mermaid
-flowchart LR
-    N["Patch Sol-Attn (MiniMax)"]
-    A["centroid_tail · BOOLEAN<br/>dense_blocks · STRING<br/>end_percent · FLOAT<br/>min_tokens · INT<br/>另有 9 项"] -->|必填| N
-    B["tau_profile · STRING"] -->|可选| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Patch Sol-Attn (MiniMax) · 接线图](art/node-371.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

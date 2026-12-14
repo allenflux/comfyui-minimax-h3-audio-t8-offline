@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-17.md)　·　[下一页](ports-19.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3SLAPrecisionV2T8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SLA Precision V2 Attention (Advanced EXP)"]
-    A["block_size · COMBO<br/>dense_last_steps · INT<br/>min_seq_len · INT<br/>model · MODEL<br/>另有 4 项"] -->|必填| N
-    B["dense_backend · COMBO<br/>dense_steps · STRING<br/>disable_fp16_accum · BOOLEAN<br/>reference_protection · BOOLEAN<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>runtime · MINIMAX_H3_SLA_PRECISION_V2_RUNTIME<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SLA Precision V2 Attention (Advanced EXP) · 接线图](art/node-171.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -58,15 +48,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SLAPrecisionV2AuditT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 SLA Precision V2 Runtime Audit (Advanced EXP)"]
-    A["av_latent · LATENT<br/>runtime · MINIMAX_H3_SLA_PRECISION_V2_RUNTIME"] -->|必填| N
-    N -->|输出| Z["av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 SLA Precision V2 Runtime Audit (Advanced EXP) · 接线图](art/node-172.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -83,15 +65,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TSTModelEXPT8`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 TST Temporal Query / 时序Query修正 (EXP/T8)"]
-    A["max_workspace_mib · INT<br/>mode · COMBO<br/>model · MODEL<br/>sigmas · SIGMAS<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>configuration_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 TST Temporal Query / 时序Query修正 (EXP/T8) · 接线图](art/node-173.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +83,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TurboSLAProfileRouterT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Turbo / SLA Profile Router (Advanced EXP)"]
-    A["base_policy · COMBO<br/>max_router_workspace_mib · INT<br/>model · MODEL<br/>profile · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>runtime · H3_T8_LIGHTX2V_SLA_RUNTIME<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Turbo / SLA Profile Router (Advanced EXP) · 接线图](art/node-174.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +106,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DLSSFrameInterpolationEXPT8`　·　菜单 `T8/MiniMax H3/Post FX/DLSS-FI`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 DLSS 视频插帧 2x (T8 EXP)"]
-    A["cut_frames · STRING<br/>runtime_directory · STRING<br/>source_video · VIDEO<br/>timeout_seconds · INT"] -->|必填| N
-    N -->|输出| Z["interpolated_video · VIDEO<br/>source_video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 DLSS 视频插帧 2x (T8 EXP) · 接线图](art/node-175.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -169,15 +127,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DLSSNRImageSuperResolutionT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/DLSS-NR`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 DLSS-NR Image / 图片超分 (T8 Advanced)"]
-    A["dlss_nr_runtime · T8_DLSS_NR_RUNTIME<br/>images · IMAGE<br/>mode · COMBO<br/>nr_auto_mask · BOOLEAN<br/>另有 13 项"] -->|必填| N
-    N -->|输出| Z["candidate · IMAGE<br/>source · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 DLSS-NR Image / 图片超分 (T8 Advanced) · 接线图](art/node-176.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +158,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DLSSNRRuntimeAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/DLSS-NR`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 DLSS-NR Runtime Audit (T8 Advanced)"]
-    A["cuda_device_index · INT<br/>dxgi_adapter_index · INT<br/>probe_mode · COMBO<br/>runtime_version · COMBO"] -->|必填| N
-    N -->|输出| Z["dlss_nr_runtime · T8_DLSS_NR_RUNTIME<br/>ready · BOOLEAN<br/>status · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 DLSS-NR Runtime Audit (T8 Advanced) · 接线图](art/node-177.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,15 +179,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DLSSNRVideoFileT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/DLSS-NR`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 DLSS-NR Video File / 文件视频超分 (T8 Advanced)"]
-    A["crf · FLOAT<br/>dlss_nr_runtime · T8_DLSS_NR_RUNTIME<br/>filename_prefix · STRING<br/>mode · COMBO<br/>另有 16 项"] -->|必填| N
-    N -->|输出| Z["candidate_video · VIDEO<br/>source_video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 DLSS-NR Video File / 文件视频超分 (T8 Advanced) · 接线图](art/node-178.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -282,17 +216,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DLSSNRVideoFramesT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/DLSS-NR`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 DLSS-NR Video Frames / 帧序列超分 (T8 Advanced)"]
-    A["dlss_nr_runtime · T8_DLSS_NR_RUNTIME<br/>fps · FLOAT<br/>frames · IMAGE<br/>mode · COMBO<br/>另有 15 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["candidate_frames · IMAGE<br/>source_frames · IMAGE<br/>audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 DLSS-NR Video Frames / 帧序列超分 (T8 Advanced) · 接线图](art/node-179.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -327,17 +251,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishAdvancedT8`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish / H3肤质收尾 (Advanced)"]
-    A["accept_candidate · BOOLEAN<br/>amount · FLOAT<br/>chunk_frames · INT<br/>execution_mode · COMBO<br/>另有 12 项"] -->|必填| N
-    B["audio · AUDIO<br/>face_plan · H3_T8_FACE_REFINE_PLAN<br/>skin_mask · MASK"] -->|可选| N
-    N -->|输出| Z["candidate · IMAGE<br/>source · IMAGE<br/>selected · IMAGE<br/>audio · AUDIO<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish / H3肤质收尾 (Advanced) · 接线图](art/node-180.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

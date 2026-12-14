@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-15.md)　·　[下一页](ports-17.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3VDNRuntimeAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 OpenVDN Runtime Audit (Advanced/T8)"]
-    A["allow_structural_base · BOOLEAN<br/>model · MODEL<br/>stage · COMBO<br/>vdn_root · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>ready · BOOLEAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 OpenVDN Runtime Audit (Advanced/T8) · 接线图](art/node-151.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +40,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3VDNRefinePlanT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 VDN Two-Pass Refine / VDN二采 (Advanced EXP/T8)"]
-    A["av_latent · LATENT<br/>first_pass_latent · LATENT<br/>model · MODEL<br/>refine_steps · INT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 VDN Two-Pass Refine / VDN二采 (Advanced EXP/T8) · 接线图](art/node-152.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +59,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FastH34StepSetupT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 FastH3 4-Step Setup (Advanced EXP/T8)"]
-    A["attention_profile · COMBO<br/>av_latent · LATENT<br/>model · MODEL<br/>task_family · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 FastH3 4-Step Setup (Advanced EXP/T8) · 接线图](art/node-153.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,15 +78,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow 8-Step Plan (EXP/T8)"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["hyperflow_plan · T8_H3_HYPERFLOW_PLAN_V1<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow 8-Step Plan (EXP/T8) · 接线图](art/node-154.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -124,15 +92,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow AV Sampler (EXP/T8)"]
-    A["av_latent · LATENT<br/>hyperflow_plan · T8_H3_HYPERFLOW_PLAN_V1<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow AV Sampler (EXP/T8) · 接线图](art/node-155.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,17 +110,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowSplitT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow Continuous Split (EXP/T8)"]
-    A["av_latent · LATENT<br/>cfg · FLOAT<br/>model_high · MODEL<br/>model_low · MODEL<br/>另有 3 项"] -->|必填| N
-    B["negative · CONDITIONING"] -->|可选| N
-    N -->|输出| Z["av_latent · LATENT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow Continuous Split (EXP/T8) · 接线图](art/node-156.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,15 +131,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowHeadPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow Head 4 Plan (EXP/T8)"]
-    A["model · MODEL"] -->|必填| N
-    N -->|输出| Z["hyperflow_plan · T8_H3_HYPERFLOW_PLAN_V1<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow Head 4 Plan (EXP/T8) · 接线图](art/node-157.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +145,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowLatentParityT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow Latent Parity Audit (EXP/T8)"]
-    A["single_av_latent · LATENT<br/>split_av_latent · LATENT"] -->|必填| N
-    N -->|输出| Z["report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow Latent Parity Audit (EXP/T8) · 接线图](art/node-158.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +161,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowLoaderT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow Loader (Two-Time EXP/T8)"]
-    A["hyperflow_file · COMBO<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow Loader (Two-Time EXP/T8) · 接线图](art/node-159.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,15 +176,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowCoarseSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/Performance/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow Partial 4 Sampler (EXP/T8)"]
-    A["av_latent · LATENT<br/>hyperflow_plan · T8_H3_HYPERFLOW_PLAN_V1<br/>model · MODEL"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow Partial 4 Sampler (EXP/T8) · 接线图](art/node-160.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

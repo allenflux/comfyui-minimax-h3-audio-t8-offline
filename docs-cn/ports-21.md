@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-20.md)　·　[下一页](ports-22.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3FlashVSRExecutionPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental/FlashVSR`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 FlashVSR Plan / 质量与显存计划 (T8 Advanced EXP)"]
-    A["base_attention_budget · FLOAT<br/>frames · IMAGE<br/>kv_retention · FLOAT<br/>local_radius · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["plan · H3_T8_FLASHVSR_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 FlashVSR Plan / 质量与显存计划 (T8 Advanced EXP) · 接线图](art/node-201.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,17 +43,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FlashVSRRestoreT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental/FlashVSR`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 FlashVSR Restore / 视频超分执行 (T8 Advanced EXP)"]
-    A["color_fix · BOOLEAN<br/>flashvsr_model · H3_T8_FLASHVSR_MODEL<br/>frames · IMAGE<br/>plan · H3_T8_FLASHVSR_PLAN<br/>另有 3 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["restored_frames · IMAGE<br/>source_frames · IMAGE<br/>audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 FlashVSR Restore / 视频超分执行 (T8 Advanced EXP) · 接线图](art/node-202.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -84,17 +66,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3RealBasicVSRRestoreT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental/Temporal Restoration`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 RealBasicVSR Temporal Restore / 时序修复 (Advanced)"]
-    A["checkpoint_branch · COMBO<br/>chunk_frames · INT<br/>frames · IMAGE<br/>model_name · COMBO<br/>另有 5 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["restored_frames · IMAGE<br/>source_frames · IMAGE<br/>audio · AUDIO<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 RealBasicVSR Temporal Restore / 时序修复 (Advanced) · 接线图](art/node-203.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,15 +91,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TopazEnvironmentEXPT8`　·　菜单 `T8/MiniMax H3/Post FX/Topaz`
 
-```mermaid
-flowchart LR
-    N["Official Topaz · 环境检查 (T8 EXP)"]
-    A["install_directory · STRING<br/>model_data_directory · STRING<br/>model_definitions_directory · STRING"] -->|必填| N
-    N -->|输出| Z["topaz_runtime · T8_OFFICIAL_TOPAZ_RUNTIME<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Official Topaz · 环境检查 (T8 EXP) · 接线图](art/node-204.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,17 +109,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TopazFrameInterpolationEXPT8`　·　菜单 `T8/MiniMax H3/Post FX/Topaz`
 
-```mermaid
-flowchart LR
-    N["Official Topaz · 视频插帧 (T8 EXP)"]
-    A["duplicate_threshold · FLOAT<br/>model_id · COMBO<br/>multiplier · COMBO<br/>source_video · VIDEO<br/>另有 2 项"] -->|必填| N
-    B["custom_model_id · STRING<br/>engine_instances · INT<br/>gpu_device_index · INT<br/>output_directory · STRING<br/>另有 1 项"] -->|可选| N
-    N -->|输出| Z["interpolated_video · VIDEO<br/>source_video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Official Topaz · 视频插帧 (T8 EXP) · 接线图](art/node-205.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -183,17 +137,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3TopazVideoEXPT8`　·　菜单 `T8/MiniMax H3/Post FX/Topaz`
 
-```mermaid
-flowchart LR
-    N["Official Topaz · 视频高清增强 (T8 EXP)"]
-    A["model_id · COMBO<br/>parameters_json · STRING<br/>scale · COMBO<br/>source_video · VIDEO<br/>另有 2 项"] -->|必填| N
-    B["add_noise · FLOAT<br/>auto_estimate_frames · INT<br/>compression · FLOAT<br/>custom_model_id · STRING<br/>另有 17 项"] -->|可选| N
-    N -->|输出| Z["enhanced_video · VIDEO<br/>source_video · VIDEO<br/>saved_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Official Topaz · 视频高清增强 (T8 EXP) · 接线图](art/node-206.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,17 +181,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptBudgetCompilerT8Advanced`　·　菜单 `T8/MiniMax H3/Prompt/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Budget + Role Compiler / 提示词预算与角色编译 (Advanced/T8)"]
-    A["allow_shared_audio · BOOLEAN<br/>append_role_bindings · BOOLEAN<br/>audio_count · INT<br/>character_limit · INT<br/>另有 6 项"] -->|必填| N
-    B["clip · CLIP"] -->|可选| N
-    N -->|输出| Z["compiled_prompt · STRING<br/>pass_audit · BOOLEAN<br/>decision · STRING<br/>character_count · INT<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Budget + Role Compiler / 提示词预算与角色编译 (Advanced/T8) · 接线图](art/node-207.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -279,17 +213,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptProviderRouterT8Advanced`　·　菜单 `T8/MiniMax H3/Prompt/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Provider Router / 提示词服务路由 (Advanced/T8)"]
-    A["allow_remote_endpoint · BOOLEAN<br/>api_key_env · STRING<br/>confirm_provider_request · BOOLEAN<br/>contract_repair_attempts · INT<br/>另有 16 项"] -->|必填| N
-    B["first_frame · IMAGE<br/>last_frame · IMAGE"] -->|可选| N
-    N -->|输出| Z["enhanced_prompt · STRING<br/>integrated_multimodal_description · STRING<br/>overall_soundscape · STRING<br/>non_diegetic_music · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Provider Router / 提示词服务路由 (Advanced/T8) · 接线图](art/node-208.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -327,15 +251,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptSemanticContractAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Prompt/Advanced`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Semantic Contract Audit / 提示词语义合同审计 (Advanced/T8)"]
-    A["accept_candidate_after_review · BOOLEAN<br/>allow_new_media_tags · BOOLEAN<br/>candidate_prompt · STRING<br/>original_prompt · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["safe_prompt · STRING<br/>candidate_prompt · STRING<br/>mechanical_pass · BOOLEAN<br/>decision · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Semantic Contract Audit / 提示词语义合同审计 (Advanced/T8) · 接线图](art/node-209.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -358,15 +274,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3AVSigmaSameNFERedistributionT8Advanced`　·　菜单 `T8/MiniMax H3/Quality/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 AV Sigma Same-NFE / 音画同NFE重分布 (Advanced)"]
-    A["accept_turbo_schedule_ood · BOOLEAN<br/>mode · COMBO<br/>profile · COMBO<br/>sampling_route · COMBO<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["sigmas · SIGMAS<br/>actual_nfe · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 AV Sigma Same-NFE / 音画同NFE重分布 (Advanced) · 接线图](art/node-210.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

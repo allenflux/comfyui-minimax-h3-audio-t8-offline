@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-18.md)　·　[下一页](ports-20.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3SkinFinishT8`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish / H3肤质收尾 (T8)"]
-    A["amount · FLOAT<br/>chunk_frames · INT<br/>execution_mode · COMBO<br/>frames · IMAGE<br/>另有 4 项"] -->|必填| N
-    B["audio · AUDIO<br/>skin_mask · MASK"] -->|可选| N
-    N -->|输出| Z["candidate · IMAGE<br/>source · IMAGE<br/>audio · AUDIO<br/>used_skin_mask · MASK<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish / H3肤质收尾 (T8) · 接线图](art/node-181.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -57,17 +47,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishDichromaticT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Dichromatic Specular / 二色反射高光抑制 (Advanced EXP)"]
-    A["accept_candidate · BOOLEAN<br/>amount · FLOAT<br/>chroma_dilution_softness · FLOAT<br/>chroma_dilution_threshold · FLOAT<br/>另有 21 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["specular_candidate · IMAGE<br/>source · IMAGE<br/>selected · IMAGE<br/>audio · AUDIO<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Dichromatic Specular / 二色反射高光抑制 (Advanced EXP) · 接线图](art/node-182.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,17 +92,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishFrequencySplitT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Frequency Split / 肤色纹理解耦 (Advanced EXP)"]
-    A["accept_candidate · BOOLEAN<br/>candidate_frames · IMAGE<br/>chunk_frames · INT<br/>clipping_epsilon · FLOAT<br/>另有 9 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["frequency_split_candidate · IMAGE<br/>source · IMAGE<br/>selected · IMAGE<br/>audio · AUDIO<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Frequency Split / 肤色纹理解耦 (Advanced EXP) · 接线图](art/node-183.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,17 +125,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishSurfaceT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Guided Surface / 引导滤波肤质收尾 (Advanced EXP)"]
-    A["accept_candidate · BOOLEAN<br/>amount · FLOAT<br/>blemish_balance · FLOAT<br/>blemish_threshold · FLOAT<br/>另有 23 项"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["surface_candidate · IMAGE<br/>source · IMAGE<br/>selected · IMAGE<br/>audio · AUDIO<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Guided Surface / 引导滤波肤质收尾 (Advanced EXP) · 接线图](art/node-184.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -212,17 +172,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishMultiPersonT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Multi-Person / 多人肤质收尾 (Advanced)"]
-    A["absolute_start_frame · INT<br/>accept_candidate · BOOLEAN<br/>amount · FLOAT<br/>bbox_ema_alpha · FLOAT<br/>另有 15 项"] -->|必填| N
-    B["audio · AUDIO<br/>previous_state · H3_T8_SKIN_FINISH_SEQUENCE_STATE"] -->|可选| N
-    N -->|输出| Z["candidate · IMAGE<br/>source · IMAGE<br/>selected · IMAGE<br/>audio · AUDIO<br/>另有 7 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Multi-Person / 多人肤质收尾 (Advanced) · 接线图](art/node-185.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -265,17 +215,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishMultiPersonProfileSemanticMaskT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Multi-Person Profile Semantic Mask / 多人侧脸语义皮肤遮罩 (Advanced EXP)"]
-    A["detection_threshold · FLOAT<br/>feature_protection_px · INT<br/>frames · IMAGE<br/>include_neck · BOOLEAN<br/>另有 13 项"] -->|必填| N
-    B["identity_assignment · H3_T8_MULTIFACE_IDENTITY_ASSIGNMENT"] -->|可选| N
-    N -->|输出| Z["semantic_skin_mask · MASK<br/>mask_preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Multi-Person Profile Semantic Mask / 多人侧脸语义皮肤遮罩 (Advanced EXP) · 接线图](art/node-186.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -307,17 +247,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishMultiPersonSemanticMaskT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Multi-Person Semantic Mask / 多人语义皮肤遮罩 (Advanced EXP)"]
-    A["detection_threshold · FLOAT<br/>feature_protection_px · INT<br/>frames · IMAGE<br/>include_neck · BOOLEAN<br/>另有 12 项"] -->|必填| N
-    B["identity_assignment · H3_T8_MULTIFACE_IDENTITY_ASSIGNMENT"] -->|可选| N
-    N -->|输出| Z["semantic_skin_mask · MASK<br/>mask_preview · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Multi-Person Semantic Mask / 多人语义皮肤遮罩 (Advanced EXP) · 接线图](art/node-187.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -348,17 +278,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishPerPersonT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Per-Person / 逐人物逐镜头肤质收尾 (Advanced EXP)"]
-    A["accept_candidate · BOOLEAN<br/>chunk_frames · INT<br/>default_amount · FLOAT<br/>default_policy · COMBO<br/>另有 11 项"] -->|必填| N
-    B["audio · AUDIO<br/>identity_assignment · H3_T8_MULTIFACE_IDENTITY_ASSIGNMENT<br/>profiles · H3_T8_SKIN_FINISH_PERSON_PROFILES"] -->|可选| N
-    N -->|输出| Z["candidate · IMAGE<br/>source · IMAGE<br/>selected · IMAGE<br/>audio · AUDIO<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Per-Person / 逐人物逐镜头肤质收尾 (Advanced EXP) · 接线图](art/node-188.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -396,17 +316,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishPersonProfileT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Person Profile / 逐人物肤质参数 (Advanced EXP)"]
-    A["amount · FLOAT<br/>preset · COMBO<br/>selector · STRING<br/>selector_type · COMBO<br/>另有 3 项"] -->|必填| N
-    B["previous_profiles · H3_T8_SKIN_FINISH_PERSON_PROFILES"] -->|可选| N
-    N -->|输出| Z["profiles · H3_T8_SKIN_FINISH_PERSON_PROFILES<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Person Profile / 逐人物肤质参数 (Advanced EXP) · 接线图](art/node-189.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -427,17 +337,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3SkinFinishPreviewAuditT8Advanced`　·　菜单 `T8/MiniMax H3/Post FX/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Skin Finish Preview / 肤质收尾预览审计 (Advanced)"]
-    A["accept_candidate · BOOLEAN<br/>candidate_frames · IMAGE<br/>comparison_position · FLOAT<br/>frame_index · INT<br/>另有 5 项"] -->|必填| N
-    B["audio_passthrough · AUDIO<br/>audio_source · AUDIO"] -->|可选| N
-    N -->|输出| Z["selected · IMAGE<br/>split_comparison · IMAGE<br/>source_crop · IMAGE<br/>candidate_crop · IMAGE<br/>另有 5 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Skin Finish Preview / 肤质收尾预览审计 (Advanced) · 接线图](art/node-190.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

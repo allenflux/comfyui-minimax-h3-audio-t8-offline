@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3PromptPacketRelayPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Packet   Relay Plan / 编译提示词转时间线 (Advanced)"]
-    A["allow_gaps · BOOLEAN<br/>allow_overlaps · BOOLEAN<br/>epsilon · FLOAT<br/>events_json · STRING<br/>另有 3 项"] -->|必填| N
-    B["prompt_relay_events · H3_T8_PROMPT_RELAY_EVENTS"] -->|可选| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>compiled_prompt · STRING<br/>length · INT<br/>timeline_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Packet → Relay Plan / 编译提示词转时间线 (Advanced) · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,17 +45,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayConditioningT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Conditioning / 分段提示词条件 (Advanced)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_vae · VAE<br/>另有 13 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>last_frame · IMAGE<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>positive · CONDITIONING<br/>av_latent · LATENT<br/>mux_audio · AUDIO<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Conditioning / 分段提示词条件 (Advanced) · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,17 +89,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayEventT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Event / 单事件串联 (Advanced)"]
-    A["enabled · BOOLEAN<br/>end · FLOAT<br/>prompt · STRING<br/>start · FLOAT"] -->|必填| N
-    B["previous_events · H3_T8_PROMPT_RELAY_EVENTS"] -->|可选| N
-    N -->|输出| Z["prompt_relay_events · H3_T8_PROMPT_RELAY_EVENTS<br/>preview_json · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Event / 单事件串联 (Advanced) · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,17 +108,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Plan / 分段提示词时间线 (Advanced)"]
-    A["allow_gaps · BOOLEAN<br/>allow_overlaps · BOOLEAN<br/>epsilon · FLOAT<br/>global_prompt · STRING<br/>另有 5 项"] -->|必填| N
-    B["prompt_relay_events · H3_T8_PROMPT_RELAY_EVENTS"] -->|可选| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>compiled_prompt · STRING<br/>length · INT<br/>timeline_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Plan / 分段提示词时间线 (Advanced) · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -174,15 +134,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayPreviewT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Preview / 时间线预检 (Advanced)"]
-    A["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN"] -->|必填| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>ready · BOOLEAN<br/>event_count · INT<br/>timeline_text · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Preview / 时间线预检 (Advanced) · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -201,15 +153,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayQueryRouteT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Query Route / 联合音画路由 (Advanced)"]
-    A["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>query_route · COMBO"] -->|必填| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Query Route / 联合音画路由 (Advanced) · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -224,15 +168,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRelayResourceEstimateT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Relay Resource Estimate / 资源预估 (Advanced)"]
-    A["additional_text_rows · INT<br/>height · INT<br/>keyframe_stills · INT<br/>manual_extra_packed_rows · INT<br/>另有 11 项"] -->|必填| N
-    N -->|输出| Z["prompt_relay_plan · H3_T8_PROMPT_RELAY_PLAN<br/>estimated_seq_len · INT<br/>peak_explicit_bias_mib · FLOAT<br/>summary_text · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Relay Resource Estimate / 资源预估 (Advanced) · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -265,17 +201,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRewriter8BT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Rewriter 8B / 多模态提示词改写 (Advanced)"]
-    A["adapter_path · STRING<br/>allow_hub_download · BOOLEAN<br/>base_model_path · STRING<br/>decoding · COMBO<br/>另有 14 项"] -->|必填| N
-    B["first_frame · IMAGE<br/>last_frame · IMAGE"] -->|可选| N
-    N -->|输出| Z["enhanced_prompt · STRING<br/>integrated_multimodal_description · STRING<br/>overall_soundscape · STRING<br/>non_diegetic_music · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Rewriter 8B / 多模态提示词改写 (Advanced) · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -311,15 +237,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3PromptRewriterUnloadT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Prompt Rewriter Unload / 手动卸载 (Advanced)"]
-    A["unload_now · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Prompt Rewriter Unload / 手动卸载 (Advanced) · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -334,17 +252,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3QwenPrefixCacheStatsT8Advanced`　·　菜单 `T8/MiniMax H3/Conditioning/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Qwen Prefix Cache Stats / 前缀缓存统计 (Advanced)"]
-    A["cache_handle · H3_T8_QWEN_PREFIX_CACHE"] -->|必填| N
-    B["after_report · STRING"] -->|可选| N
-    N -->|输出| Z["report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Qwen Prefix Cache Stats / 前缀缓存统计 (Advanced) · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

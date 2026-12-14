@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-09.md)　·　[下一页](ports-11.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MiniMaxH3LongVideoAutoQueueT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Auto Accept   Continue / 自动接受续跑 (EXP/T8)"]
-    A["audio_seam_policy · COMBO<br/>auto_accept · BOOLEAN<br/>bridge_ms · FLOAT<br/>candidate_json_path · STRING<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>accepted · BOOLEAN<br/>manifest_path · STRING<br/>final_video_path · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Auto Accept & Continue / 自动接受续跑 (EXP/T8) · 接线图](art/node-091.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -58,15 +50,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoBackgroundStartT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Background Start / 后台长视频启动 (EXP/T8)"]
-    A["chain_id · STRING<br/>execution_mode · COMBO<br/>max_retries · INT<br/>release_policy · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["chain_id · STRING<br/>auto_accept · BOOLEAN<br/>job_id · STRING<br/>background_state_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Background Start / 后台长视频启动 (EXP/T8) · 接线图](art/node-092.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,15 +70,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoOrchestratorT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Chain Orchestrator / 总时长自动分段 (EXP/T8)"]
-    A["base_seed · INT<br/>chain_id · STRING<br/>context_frames · COMBO<br/>global_prompt · STRING<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["chain_id · STRING<br/>segment_index · INT<br/>length · INT<br/>context_frames · INT<br/>另有 18 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Chain Orchestrator / 总时长自动分段 (EXP/T8) · 接线图](art/node-093.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -140,15 +116,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoComposeAcceptedT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Compose Accepted / 合成已接受片段 (EXP/T8)"]
-    A["audio_seam_policy · COMBO<br/>bridge_ms · FLOAT<br/>chain_id · STRING<br/>crf · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Compose Accepted / 合成已接受片段 (EXP/T8) · 接线图](art/node-094.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,15 +138,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3NFEResumeSamplerT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Dual-Clock NFE Checkpoint + Resume / 双时钟步边界断点恢复 (Advanced EXP/T8)"]
-    A["allow_replace_existing · BOOLEAN<br/>av_latent · LATENT<br/>checkpoint_path · STRING<br/>confirm_checkpoint_write · BOOLEAN<br/>另有 8 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>sampler · SAMPLER<br/>sigmas · SIGMAS<br/>status · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Dual-Clock NFE Checkpoint + Resume / 双时钟步边界断点恢复 (Advanced EXP/T8) · 接线图](art/node-095.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,15 +167,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3FreeNoiseLongVideoT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 FreeNoise Long Video / 长视频噪声重排 (Advanced EXP)"]
-    A["base_seed · INT<br/>mode · COMBO<br/>model · MODEL<br/>reuse_ratio · FLOAT"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 FreeNoise Long Video / 长视频噪声重排 (Advanced EXP) · 接线图](art/node-096.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +184,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowSingle8LongVideoEXPT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow 原生8步长片 / Single8 (EXP/T8)"]
-    A["audio_seam_policy · COMBO<br/>audio_vae · VAE<br/>base_seed · INT<br/>bit_depth · COMBO<br/>另有 19 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_segments · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow 原生8步长片 / Single8 (EXP/T8) · 接线图](art/node-097.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -282,15 +226,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3HyperFlowLongVideoEXPT8`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 HyperFlow 双采长片 / Long Video (EXP/T8)"]
-    A["audio_seam_policy · COMBO<br/>audio_vae · VAE<br/>base_seed · INT<br/>bit_depth · COMBO<br/>另有 23 项"] -->|必填| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_segments · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 HyperFlow 双采长片 / Long Video (EXP/T8) · 接线图](art/node-098.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -336,17 +272,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoInNodeLoopEffectsT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 In-Node Long Video + Relay/EAV / 内循环长视频增强 (Advanced EXP/T8)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_seam_policy · COMBO<br/>另有 43 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>last_frame · IMAGE<br/>另有 9 项"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_segments · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 In-Node Long Video + Relay/EAV / 内循环长视频增强 (Advanced EXP/T8) · 接线图](art/node-099.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -425,17 +351,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3LongVideoInNodeLoopT8Advanced`　·　菜单 `T8/MiniMax H3/Long Video/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 In-Node Long Video Loop / 节点内循环长视频 (Advanced EXP/T8)"]
-    A["add_source_as_reference · BOOLEAN<br/>audio_denoise_strength · FLOAT<br/>audio_mode · COMBO<br/>audio_seam_policy · COMBO<br/>另有 34 项"] -->|必填| N
-    B["drive_audio · AUDIO<br/>final_audio · AUDIO<br/>first_frame · IMAGE<br/>last_frame · IMAGE<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["video · VIDEO<br/>video_path · STRING<br/>manifest_path · STRING<br/>completed_segments · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 In-Node Long Video Loop / 节点内循环长视频 (Advanced EXP/T8) · 接线图](art/node-100.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

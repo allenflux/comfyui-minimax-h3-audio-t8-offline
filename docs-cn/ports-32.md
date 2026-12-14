@@ -1,4 +1,4 @@
-# comfyui-minimax-h3-audio-T8 · 接线图册
+# MiniMax H3 Audio T8 · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-31.md)　·　[下一页](ports-33.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `MiniMaxH3StillConditioningT8`　·　菜单 `T8/MiniMax H3/Still/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Reference Image Edit (EXP/T8)"]
-    A["audio_target · COMBO<br/>canvas_mode · COMBO<br/>clip · CLIP<br/>edit_image · IMAGE<br/>另有 8 项"] -->|必填| N
-    B["ref_images · COMFY_AUTOGROW_V3"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>av_latent · LATENT<br/>conditioned_prompt · STRING<br/>media_map_json · STRING<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Reference Image Edit (EXP/T8) · 接线图](art/node-311.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -60,15 +50,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3StillDecodeT8`　·　菜单 `T8/MiniMax H3/Still/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Still Decode (EXP/T8)"]
-    A["av_latent · LATENT<br/>frame_index · INT<br/>frame_selection · COMBO<br/>video_vae · VAE"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>candidate_frames · IMAGE<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Still Decode (EXP/T8) · 接线图](art/node-312.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,17 +68,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3StillPreflightT8`　·　菜单 `T8/MiniMax H3/Still/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Still Preflight (EXP/T8)"]
-    A["audio_target · COMBO<br/>canvas_mode · COMBO<br/>height · INT<br/>reference_strength · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["edit_image · IMAGE<br/>model · MODEL<br/>ref_images · COMFY_AUTOGROW_V3<br/>video_vae · VAE"] -->|可选| N
-    N -->|输出| Z["ready · BOOLEAN<br/>warning_count · INT<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Still Preflight (EXP/T8) · 接线图](art/node-313.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -120,15 +92,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3DirectorProjectT8`　·　菜单 `T8/MiniMax H3/Studio`
 
-```mermaid
-flowchart LR
-    N["曜石导演台 / Obsidian Director D1 (T8)"]
-    A["project_json · STRING<br/>shot_id · STRING"] -->|必填| N
-    N -->|输出| Z["compiled_prompt · STRING<br/>width · INT<br/>height · INT<br/>length · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![曜石导演台 / Obsidian Director D1 (T8) · 接线图](art/node-314.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -149,15 +113,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorArtifactQuarantineT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Artifact Quarantine / 候选文件可恢复隔离 (Advanced EXP/T8)"]
-    A["action · COMBO<br/>confirm_action · BOOLEAN<br/>execution_epoch · INT<br/>execution_manifest_json · STRING<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["execution_manifest · H3_T8_CREATOR_QUARANTINE_MANIFEST<br/>status · STRING<br/>manifest_json · STRING<br/>file_count · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Artifact Quarantine / 候选文件可恢复隔离 (Advanced EXP/T8) · 接线图](art/node-315.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -184,17 +140,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorRetentionPlanT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Artifact Retention Plan / 候选保留与拟删除清单 (Advanced/T8)"]
-    A["confirm_artifact_paths_reviewed · BOOLEAN<br/>workspace · H3_T8_CREATOR_WORKSPACE"] -->|必填| N
-    B["ledger · H3_T8_CREATOR_RUN_LEDGER"] -->|可选| N
-    N -->|输出| Z["retention_plan · H3_T8_CREATOR_RETENTION_PLAN<br/>status · STRING<br/>keep_manifest_json · STRING<br/>proposed_delete_manifest_json · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Artifact Retention Plan / 候选保留与拟删除清单 (Advanced/T8) · 接线图](art/node-316.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -216,17 +162,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorResumePlanT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Resume Plan / 下一候选与继续位置 (Advanced/T8)"]
-    A["workspace · H3_T8_CREATOR_WORKSPACE"] -->|必填| N
-    B["ledger · H3_T8_CREATOR_RUN_LEDGER"] -->|可选| N
-    N -->|输出| Z["resume_plan · H3_T8_CREATOR_RESUME_PLAN<br/>action · STRING<br/>run_position · INT<br/>variant_index · INT<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Resume Plan / 下一候选与继续位置 (Advanced/T8) · 接线图](art/node-317.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -248,17 +184,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorRunReceiptT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Run Receipt / 候选运行回执 (Advanced/T8)"]
-    A["artifact_manifest_json · STRING<br/>attempt_number · INT<br/>cache_observation · COMBO<br/>notes · STRING<br/>另有 5 项"] -->|必填| N
-    B["previous_ledger · H3_T8_CREATOR_RUN_LEDGER"] -->|可选| N
-    N -->|输出| Z["ledger · H3_T8_CREATOR_RUN_LEDGER<br/>event_json · STRING<br/>ledger_json · STRING<br/>report_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Run Receipt / 候选运行回执 (Advanced/T8) · 接线图](art/node-318.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -285,15 +211,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorSegmentCacheT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Segment Cache / 创作分段语义缓存计划 (Advanced EXP/T8)"]
-    A["cache_index_json · STRING<br/>effect_plan_json · STRING<br/>lora_contract_json · STRING<br/>maximum_cache_gib · FLOAT<br/>另有 4 项"] -->|必填| N
-    N -->|输出| Z["cache_plan · H3_T8_CREATOR_SEGMENT_CACHE_PLAN<br/>status · STRING<br/>hit_count · INT<br/>invalid_count · INT<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Segment Cache / 创作分段语义缓存计划 (Advanced EXP/T8) · 接线图](art/node-319.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -318,17 +236,7 @@ flowchart LR
 
 工作流标识 `MiniMaxH3CreatorShotOverrideT8Advanced`　·　菜单 `T8/MiniMax H3/Studio/Experimental`
 
-```mermaid
-flowchart LR
-    N["MiniMax H3 Creator Shot Override / 可编辑镜头卡 (Advanced/T8)"]
-    A["compiled_prompt_override · STRING<br/>enabled · BOOLEAN<br/>hold_frames · INT<br/>hold_policy · COMBO<br/>另有 8 项"] -->|必填| N
-    B["previous_edits · H3_T8_CREATOR_EDIT_PLAN"] -->|可选| N
-    N -->|输出| Z["edit_plan · H3_T8_CREATOR_EDIT_PLAN<br/>edit_plan_json · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniMax H3 Creator Shot Override / 可编辑镜头卡 (Advanced/T8) · 接线图](art/node-320.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

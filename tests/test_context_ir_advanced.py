@@ -34,7 +34,7 @@ def _args(**overrides):
         "audio_transcript": "",
         "endpoint": "https://example.invalid/v1/chat/completions",
         "provider_model": "vision-model",
-        "api_key_env": "T8_TEST_PROVIDER_KEY",
+        "api_key_env": "T8_CONTEXT_IR_API_KEY",
         "confirm_external_upload": False,
         "maximum_visual_frames": 8,
         "maximum_image_edge": 768,
@@ -97,7 +97,8 @@ def test_external_provider_requires_confirmation_before_key_or_network(monkeypat
 
 
 def test_external_provider_samples_frames_and_never_serializes_key(monkeypatch):
-    monkeypatch.setenv("T8_TEST_PROVIDER_KEY", "secret-value-not-for-report")
+    monkeypatch.setenv("T8_CONTEXT_IR_ALLOWED_ENDPOINTS", "https://example.invalid")
+    monkeypatch.setenv("T8_CONTEXT_IR_API_KEY", "secret-value-not-for-report")
     observed = {}
 
     def fake_call(**kwargs):
@@ -135,7 +136,8 @@ def test_external_provider_samples_frames_and_never_serializes_key(monkeypatch):
 
 
 def test_cleartext_remote_endpoint_is_rejected(monkeypatch):
-    monkeypatch.setenv("T8_TEST_PROVIDER_KEY", "secret")
+    monkeypatch.setenv("T8_CONTEXT_IR_ALLOWED_ENDPOINTS", "https://example.invalid")
+    monkeypatch.setenv("T8_CONTEXT_IR_API_KEY", "secret")
     with pytest.raises(ValueError, match="loopback"):
         build_context_ir(
             **_args(

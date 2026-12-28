@@ -36,7 +36,11 @@ def parse_origin(url: str) -> tuple[str, str, int]:
         raise ValueError(f"Invalid HTTP(S) URL: {url!r}")
     if parsed.username is not None or parsed.password is not None:
         raise ValueError("URLs with embedded credentials are not allowed.")
-    port = parsed.port or (443 if scheme == "https" else 80)
+    port = parsed.port
+    if port == 0:
+        raise ValueError("Invalid endpoint port")
+    if port is None:
+        port = 443 if scheme == "https" else 80
     return scheme, parsed.hostname.lower().rstrip("."), port
 
 
@@ -148,10 +152,20 @@ def assert_trusted_secret_endpoint(
                     return cleaned
             except ValueError:
                 pass
-    allowed = _allowed_hosts_from_env(allowlist_envs)
-    if host in allowed or f"{host}:{port}" in allowed:
-        return cleaned
-    if scheme == "https" and (
+    # A configured URL grants one origin. Bare host entries grant the
+    # standard HTTPS port, and host:port explicitly selects a custom port.
+    for env_name in allowlist_envs:
+        for entry in os.environ.get(env_name, "").split(","):
+            entry = entry.strip()
+            if not entry:
+                continue
+            try:
+                origin = parse_origin(entry if "://" in entry else "https://" + entry)
+            except ValueError:
+                continue
+            if origin == (scheme, host, port):
+                return cleaned
+    if scheme == "https" and port == 443 and (
         host in _DEFAULT_ALLOWED_HTTPS_HOSTS
         or host in {h.lower().rstrip(".") for h in official_hosts}
     ):

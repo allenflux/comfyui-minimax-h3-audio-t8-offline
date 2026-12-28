@@ -463,7 +463,8 @@ def test_remote_endpoint_requires_https_permission_and_environment_key(monkeypat
                 endpoint="https://provider.example/v1/chat/completions",
             )
         )
-    monkeypatch.setenv("T8_PROVIDER_TEST_KEY", "do-not-serialize")
+    monkeypatch.setenv("T8_PROMPT_PROVIDER_ALLOWED_ENDPOINTS", "https://provider.example")
+    monkeypatch.setenv("T8_PROMPT_PROVIDER_API_KEY", "do-not-serialize")
     monkeypatch.setattr(provider, "_open_json", lambda **_kwargs: _openai_payload())
     result = provider.rewrite_prompt_provider(
         **_args(
@@ -471,7 +472,7 @@ def test_remote_endpoint_requires_https_permission_and_environment_key(monkeypat
             confirm_provider_request=True,
             allow_remote_endpoint=True,
             endpoint="https://provider.example/v1/chat/completions",
-            api_key_env="T8_PROVIDER_TEST_KEY",
+            api_key_env="T8_PROMPT_PROVIDER_API_KEY",
         )
     )
     assert "do-not-serialize" not in result[-1]

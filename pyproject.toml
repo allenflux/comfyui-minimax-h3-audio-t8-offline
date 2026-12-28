@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-minimax-h3-audio-t8-offline"
 description = "Offline-ready, memory-guarded repackaging of comfyui-minimax-h3-audio-T8 with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
-version = "1.86.7"
+version = "1.86.8"
 license = { file = "LICENSE" }
 dependencies = []
 

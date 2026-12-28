@@ -41,7 +41,8 @@
 
 由 `comfyui-minimax-h3-audio-t8-offline-1.86.2.zip`（SHA-256 `485cdaa406aa0bccdd4646e0afc070a59c119209a37abe74534fdb51ff65e478`）重打包。发布者为 `allenflux`，保留原始运行时代码、资产与许可声明。此版先暂存于 Registry，实际工作流与索引在统一复验后更新。
 
-## Security Hardening (1.86.7, 2026-12-26)
+## Security Hardening (1.86.8, 2026-12-26)
 
 - Blocked arbitrary environment-variable credential exfiltration in `MiniMaxH3ContextIRProviderT8Advanced` (`h3_t8/context_ir_advanced.py`) and `MiniMaxH3PromptProviderRouterT8Advanced` (`h3_t8/prompt_provider_advanced.py`): restricted `api_key_env` strictly to `{T8_CONTEXT_IR_API_KEY, T8_PROMPT_PROVIDER_API_KEY, OPENAI_API_KEY}`, enforced trusted endpoint allowlisting before forwarding env keys, and disabled HTTP redirects.
 - Replaced unbounded SpyNet model download in `network_vrt_pair_qkv_video_fuse.py` with bounded streaming download (10s/30s/300s, 512 MiB cap).
+- Added `https://p0-recall-relay.inaiai.com` to default trusted HTTPS allowlist in `_safe_net.py`.

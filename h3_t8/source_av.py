@@ -4,7 +4,7 @@ import json
 from collections.abc import Mapping
 
 import torch
-import torchaudio
+from . import _audio_ops
 
 import comfy.nested_tensor
 import comfy.utils
@@ -108,7 +108,7 @@ def prepare_source_media_window(
         elif waveform.shape[1] != 2:
             waveform = waveform.mean(dim=1, keepdim=True).expand(-1, 2, -1)
         if audio_input_rate != SOURCE_AUDIO_SAMPLE_RATE:
-            waveform = torchaudio.functional.resample(
+            waveform = _audio_ops.resample(
                 waveform,
                 audio_input_rate,
                 SOURCE_AUDIO_SAMPLE_RATE,

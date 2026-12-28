@@ -3,7 +3,7 @@ from __future__ import annotations
 from collections.abc import Mapping
 
 import torch
-import torchaudio
+from . import _audio_ops
 
 import comfy.model_management
 import comfy.nested_tensor
@@ -175,7 +175,7 @@ def encode_audio_once(audio_vae, audio: Mapping) -> torch.Tensor:
     waveform, sample_rate = validate_audio(audio)
     vae_sample_rate = int(getattr(audio_vae, "audio_sample_rate", 32000))
     if sample_rate != vae_sample_rate:
-        waveform = torchaudio.functional.resample(waveform, sample_rate, vae_sample_rate)
+        waveform = _audio_ops.resample(waveform, sample_rate, vae_sample_rate)
     ensure_h3_audio_vae_non_aligned_crop_compat(audio_vae)
     latent = audio_vae.encode(waveform[:1].movedim(1, -1))
     if not isinstance(latent, torch.Tensor) or latent.ndim != 4:

@@ -367,12 +367,14 @@ class SpyNet(nn.Module):
         self.basic_module = nn.ModuleList([BasicModule() for _ in range(6)])
         if load_path:
             if not os.path.exists(load_path):
-                import requests
+                from ...._safe_net import bounded_download_to_file
                 url = 'https://github.com/JingyunLiang/VRT/releases/download/v0.0/spynet_sintel_final-3d2a1287.pth'
-                r = requests.get(url, allow_redirects=True)
                 print(f'downloading SpyNet pretrained model from {url}')
-                os.makedirs(os.path.dirname(load_path), exist_ok=True)
-                open(load_path, 'wb').write(r.content)
+                bounded_download_to_file(
+                    url, load_path, connect_timeout=10, read_timeout=30,
+                    total_timeout=300, max_bytes=512 * 1024 * 1024,
+                    allow_redirects=True, validate_ssrf=True,
+                )
 
             self.load_state_dict(torch.load(load_path, map_location=lambda storage, loc: storage)['params'])
 

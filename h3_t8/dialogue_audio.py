@@ -6,7 +6,7 @@ from typing import Mapping
 
 import torch
 import torch.nn.functional as torch_functional
-import torchaudio
+from . import _audio_ops
 
 from .core import validate_audio
 
@@ -32,7 +32,7 @@ def _prepare_audio(audio: Mapping, name: str, output_sample_rate: int) -> torch.
     waveform, sample_rate = validate_audio(audio, name)
     output = waveform.detach().to(device="cpu", dtype=torch.float32)
     if sample_rate != output_sample_rate:
-        output = torchaudio.functional.resample(output, sample_rate, output_sample_rate)
+        output = _audio_ops.resample(output, sample_rate, output_sample_rate)
     return _to_stereo(output).contiguous()
 
 

@@ -11,7 +11,7 @@ import unicodedata
 
 import numpy as np
 import torch
-import torchaudio
+from . import _audio_ops
 
 import folder_paths
 
@@ -269,7 +269,7 @@ def _audio_to_asr_array(audio: Mapping) -> np.ndarray:
         waveform.detach().to(device="cpu", dtype=torch.float32)
     ).mean(dim=1)
     if sample_rate != 16000:
-        mono = torchaudio.functional.resample(mono, sample_rate, 16000)
+        mono = _audio_ops.resample(mono, sample_rate, 16000)
     return mono[0].contiguous().numpy()
 
 
@@ -345,7 +345,7 @@ def _speaker_array(audio: Mapping) -> np.ndarray:
         waveform.detach().to(device="cpu", dtype=torch.float32)
     ).mean(dim=1)
     if sample_rate != 16000:
-        mono = torchaudio.functional.resample(mono, sample_rate, 16000)
+        mono = _audio_ops.resample(mono, sample_rate, 16000)
     return mono[0].contiguous().numpy()
 
 

@@ -10,7 +10,7 @@ from typing import Any
 
 import torch
 import torch.nn.functional as F
-import torchaudio
+from . import _audio_ops
 
 from .core import (
     AUDIO_LATENT_FPS,
@@ -711,7 +711,7 @@ def _stretch_audio_by_holds(
                 window=window,
                 return_complex=True,
             )
-            spectrum = torchaudio.functional.phase_vocoder(
+            spectrum = _audio_ops.phase_vocoder(
                 spectrum,
                 rate,
                 phase_advance,
@@ -938,7 +938,7 @@ def recover_motion_av(
             generated_waveform, generated_rate = validate_audio(recovered_pass2)
             reference = original["waveform"]
             if pass1_rate != generated_rate:
-                reference = torchaudio.functional.resample(reference, pass1_rate, generated_rate)
+                reference = _audio_ops.resample(reference, pass1_rate, generated_rate)
             target = generated_waveform.shape[-1]
             if reference.shape[-1] > target:
                 reference = reference[..., :target]
@@ -1290,7 +1290,7 @@ def _blend_audio_segment(
     base_waveform = base_waveform.detach().float().cpu()
     segment_waveform = segment_waveform.detach().float().cpu()
     if segment_rate != base_rate:
-        segment_waveform = torchaudio.functional.resample(
+        segment_waveform = _audio_ops.resample(
             segment_waveform, segment_rate, base_rate
         )
     start_frame = int(window["source_start"])

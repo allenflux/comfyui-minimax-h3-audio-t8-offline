@@ -19,10 +19,25 @@ def _digest(path):
 
 
 # This is an import-time *disk observation*, not proof of another module's bytecode.
-IMPORT_OBSERVATIONS = {str(Path(module.__file__).resolve()): _digest(module.__file__)
-                       for module in list(sys.modules.values())
-                       if getattr(module, "__file__", None)
-                       and str(ROOT / "h3_t8") in str(Path(module.__file__).resolve())}
+def _observed_sources():
+    # Limit filesystem resolution to candidate modules from this pack. Check
+    # qualified module names as well so a symlinked custom_nodes root works.
+    runtime = ROOT / "h3_t8"
+    owner = __package__.split(".h3_t8")[0] if __package__ else ""
+    observed = {}
+    for name, module in tuple(sys.modules.items()):
+        filename = getattr(module, "__file__", None)
+        if not filename:
+            continue
+        if "h3_t8" not in str(filename) and not (owner and name.startswith(owner + ".")):
+            continue
+        path = Path(filename).resolve()
+        if path.is_relative_to(runtime) and str(path) not in observed:
+            observed[str(path)] = _digest(path)
+    return observed
+
+
+IMPORT_OBSERVATIONS = _observed_sources()
 
 
 def diagnose_node_source(node_id, node_classes):

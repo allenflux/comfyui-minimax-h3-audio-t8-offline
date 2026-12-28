@@ -10,7 +10,7 @@ import unicodedata
 
 import torch
 import torch.nn.functional as torch_functional
-import torchaudio
+from . import _audio_ops
 
 from comfy_extras.nodes_audio import vae_decode_audio
 
@@ -180,13 +180,13 @@ def prepare_reference_audio(
     if selected.shape[-1] < round(H3_MIN_REFERENCE_SECONDS * sample_rate):
         raise ValueError("reference crop contains less than 2.0 seconds of audio")
     if sample_rate != H3_AUDIO_SAMPLE_RATE:
-        selected = torchaudio.functional.resample(
+        selected = _audio_ops.resample(
             selected, sample_rate, H3_AUDIO_SAMPLE_RATE
         )
     selected = _to_stereo(selected)
     selected = selected - selected.mean(dim=-1, keepdim=True)
     if highpass_60hz:
-        selected = torchaudio.functional.highpass_biquad(
+        selected = _audio_ops.highpass_biquad(
             selected, H3_AUDIO_SAMPLE_RATE, 60.0
         )
     if peak_limit_minus_3_dbfs:
@@ -746,7 +746,7 @@ def assemble_speech_audio(
         waveform, sample_rate = validate_audio(audio, "audio_segment")
         waveform = waveform.detach().to(device="cpu", dtype=torch.float32)
         if sample_rate != output_sample_rate:
-            waveform = torchaudio.functional.resample(
+            waveform = _audio_ops.resample(
                 waveform, sample_rate, output_sample_rate
             )
         waveform = _to_stereo(waveform)

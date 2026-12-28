@@ -6,7 +6,7 @@ from typing import Mapping
 
 import torch
 import torch.nn.functional as functional
-import torchaudio
+from . import _audio_ops
 
 import comfy.nested_tensor
 
@@ -263,7 +263,7 @@ def _fit_audio_pair(source_audio, repaired_audio):
     source, source_rate = validate_audio(source_audio, "source_audio")
     repaired, repaired_rate = validate_audio(repaired_audio, "repaired_audio")
     if repaired_rate != source_rate:
-        repaired = torchaudio.functional.resample(repaired, repaired_rate, source_rate)
+        repaired = _audio_ops.resample(repaired, repaired_rate, source_rate)
     channels = max(source.shape[1], repaired.shape[1])
 
     def match(value):

@@ -279,7 +279,11 @@ def _call_openai_compatible(
         },
         method="POST",
     )
-    with urlopen(request, timeout=float(timeout_seconds)) as response:
+    from urllib.request import HTTPRedirectHandler, build_opener
+    class _NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            return None
+    with build_opener(_NoRedirect()).open(request, timeout=float(timeout_seconds)) as response:
         raw = response.read(int(maximum_response_bytes) + 1)
     if len(raw) > maximum_response_bytes:
         raise ValueError("Provider response exceeds maximum_response_bytes")
@@ -347,13 +351,24 @@ def build_context_ir(
         raise ValueError("timeout_seconds must be between 1 and 600")
     if not 4096 <= int(maximum_response_bytes) <= 4 * 1024 * 1024:
         raise ValueError("maximum_response_bytes is outside the supported range")
+    _ALLOWED_ENV_KEYS = frozenset({"T8_CONTEXT_IR_API_KEY", "T8_PROMPT_PROVIDER_API_KEY", "OPENAI_API_KEY"})
     env_name = _text(api_key_env, "api_key_env", required=True, maximum=64)
-    if not ENV_NAME.fullmatch(env_name):
-        raise ValueError("api_key_env must be an uppercase environment-variable name")
+    if not ENV_NAME.fullmatch(env_name) or env_name not in _ALLOWED_ENV_KEYS:
+        raise ValueError(
+            f"Disallowed api_key_env {env_name!r}; only {sorted(_ALLOWED_ENV_KEYS)} are permitted."
+        )
     api_key = os.environ.get(env_name, "")
     if not api_key:
         raise ValueError(f"Required API key environment variable is not set: {env_name}")
     resolved_endpoint, endpoint_host = _endpoint(endpoint)
+    from ._safe_net import assert_trusted_secret_endpoint
+    assert_trusted_secret_endpoint(
+        resolved_endpoint,
+        official_hosts=("api.openai.com",),
+        configured_url_envs=("T8_CONTEXT_IR_ENDPOINT", "OPENAI_BASE_URL"),
+        allowlist_envs=("T8_CONTEXT_IR_ALLOWED_ENDPOINTS", "T8_ALLOWED_PROVIDER_HOSTS"),
+        purpose="MiniMaxH3ContextIRProviderT8Advanced",
+    )
     model = _text(provider_model, "provider_model", required=True, maximum=256)
     images, sampled_indices = _encode_visual_frames(
         reference_images,

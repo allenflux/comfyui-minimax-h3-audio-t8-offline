@@ -18,7 +18,7 @@ import folder_paths
 from safetensors import safe_open
 from safetensors.torch import save_file
 import torch
-import torchaudio
+from . import _audio_ops
 
 from .core import validate_audio
 from .conditioning import build_conditioning
@@ -283,7 +283,7 @@ def fit_audio_for_adr(
             return_complex=True,
         )
         phase_advance = torch.linspace(0, math.pi * hop_length, spectrum.shape[-2], dtype=flat.dtype)[..., None]
-        stretched = torchaudio.functional.phase_vocoder(spectrum, rate=rate, phase_advance=phase_advance)
+        stretched = _audio_ops.phase_vocoder(spectrum, rate=rate, phase_advance=phase_advance)
         flat = torch.istft(
             stretched,
             n_fft=n_fft,
@@ -300,7 +300,7 @@ def fit_audio_for_adr(
     if float(pitch_semitones) != 0.0:
         if not -12.0 <= float(pitch_semitones) <= 12.0:
             raise ValueError("pitch_semitones must stay within -12 to +12")
-        output = torchaudio.functional.pitch_shift(output, sample_rate, float(pitch_semitones))
+        output = _audio_ops.pitch_shift(output, sample_rate, float(pitch_semitones))
     if output.shape[-1] < target_samples:
         output = torch.nn.functional.pad(output, (0, target_samples - output.shape[-1]))
     output = output[..., :target_samples].contiguous()

@@ -545,14 +545,26 @@ def rewrite_prompt_provider(
         allow_remote_endpoint=bool(allow_remote_endpoint),
     )
     model = _text(provider_model, "provider_model", required=True, maximum=256)
+    _ALLOWED_ENV_KEYS = frozenset({"T8_PROMPT_PROVIDER_API_KEY", "T8_CONTEXT_IR_API_KEY", "OPENAI_API_KEY"})
     env_name = str(api_key_env or "").strip()
     api_key = ""
     if env_name:
-        if not ENV_NAME.fullmatch(env_name):
-            raise ValueError("api_key_env must be an uppercase environment-variable name")
+        if not ENV_NAME.fullmatch(env_name) or env_name not in _ALLOWED_ENV_KEYS:
+            raise ValueError(
+                f"Disallowed api_key_env {env_name!r}; only {sorted(_ALLOWED_ENV_KEYS)} are permitted."
+            )
         api_key = os.environ.get(env_name, "")
         if not api_key:
             raise ValueError(f"Required API key environment variable is not set: {env_name}")
+        if not loopback:
+            from ._safe_net import assert_trusted_secret_endpoint
+            assert_trusted_secret_endpoint(
+                resolved_endpoint,
+                official_hosts=("api.openai.com",),
+                configured_url_envs=("T8_PROMPT_PROVIDER_ENDPOINT", "OPENAI_BASE_URL"),
+                allowlist_envs=("T8_PROMPT_PROVIDER_ALLOWED_ENDPOINTS", "T8_ALLOWED_PROVIDER_HOSTS"),
+                purpose="MiniMaxH3PromptProviderRouterT8Advanced",
+            )
     if not loopback and not api_key:
         raise ValueError("a non-loopback provider requires api_key_env")
 

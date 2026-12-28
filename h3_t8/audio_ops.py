@@ -4,7 +4,7 @@ import json
 
 import torch
 import torch.nn.functional as torch_functional
-import torchaudio
+from . import _audio_ops
 
 from comfy_extras.nodes_audio import vae_decode_audio
 
@@ -43,7 +43,7 @@ def decode_av_latent(av_latent: dict, video_vae, audio_vae):
 def _resample(waveform: torch.Tensor, source_rate: int, target_rate: int) -> torch.Tensor:
     if source_rate == target_rate:
         return waveform
-    return torchaudio.functional.resample(waveform, source_rate, target_rate)
+    return _audio_ops.resample(waveform, source_rate, target_rate)
 
 
 def _match_channels(waveform: torch.Tensor, target_channels: int) -> torch.Tensor:
